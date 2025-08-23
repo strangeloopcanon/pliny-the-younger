@@ -76,3 +76,15 @@ Should you commit these folders?
 - Multiple valid rollouts exist (partial‑order constraints). Use server sessions to branch and explore.
 - Outputs are named by tool keywords (e.g., `aligned.bam`, `variants.vcf`, `report.html`).
 - Secrets: `.env` is gitignored. Never commit keys.
+
+### At a Glance (Flow Diagram)
+
+```
+┌───────────────────────────┐     ┌────────────────────────┐     ┌──────────────────────────┐     ┌─────────────────────┐
+│ WorkflowHub (TRS/RO‑Crate)│ --> │ harvest/workflowhub/ga │ --> │  dags/galaxy/*.json       │ --> │  Environment (play)  │
+└─────────────┬─────────────┘     └──────────┬─────────────┘     └──────────┬──────────────┘     └──────────┬──────────┘
+              │                                (build_galaxy_dags.py)        │                                │
+              │ (fetch_workflowhub_ga.py)                                     │ (run_env_cli / mcp_server)     │
+              ▼                                                               ▼                                ▼
+        ga_manifest.json                                             galaxy_manifest.json                 traces/*.json
+```
