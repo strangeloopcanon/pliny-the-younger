@@ -198,6 +198,9 @@ dags/*
 !dags/README.md
 !dags/.gitkeep
 
+# Allow tracking the Python package at repo root named 'env/' (not a virtualenv)
+!env/
+
 # Nextflow build artifacts
 work/
 .nextflow*
