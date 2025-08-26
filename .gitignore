@@ -209,3 +209,4 @@ work/
 *.dot
 
 # Catalogs and manifests (keep locally unless curated)
+catalog/
