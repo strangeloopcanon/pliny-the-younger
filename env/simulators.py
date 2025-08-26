@@ -21,15 +21,27 @@ def guess_outputs(label: str) -> List[str]:
     elif any(k in l for k in ["samtools", "sort", "index"]):
         outs = ["sorted.bam", "sorted.bam.bai"]
     elif any(k in l for k in ["rsem", "kallisto", "salmon", "quant"]):
-        outs = ["quant.genes.results"]
+        # Pick a representative quant output name
+        if "kallisto" in l:
+            outs = ["abundance.tsv"]
+        elif "salmon" in l:
+            outs = ["quant.sf"]
+        else:
+            outs = ["quant.genes.results"]
     elif any(k in l for k in ["macs", "peaks", "chipseq"]):
         outs = ["peaks.xls"]
     elif any(k in l for k in ["gatk", "variant", "vcf", "freebayes", "bcftools"]):
-        outs = ["variants.vcf"]
+        outs = ["variants.vcf", "variants.vcf.gz", "variants.vcf.gz.tbi"]
     elif any(k in l for k in ["bedtools", "bedgraph", "bed"]):
         outs = ["output.bed"]
-    elif any(k in l for k in ["fastqc", "qc", "qualimap"]):
-        outs = ["report.html"]
+    elif any(k in l for k in ["fastqc", "qc", "qualimap", "multiqc", "report"]):
+        # MultiQC produces an HTML report and a data dir; others simplified
+        if "multiqc" in l:
+            outs = ["multiqc_report.html", "multiqc_data/multiqc_data.json"]
+        elif "qualimap" in l:
+            outs = ["qualimapReport.html"]
+        else:
+            outs = ["report.html"]
     else:
         # fallback generic outputs, deterministic
         safe = re.sub(r"[^a-z0-9]+", "_", l)[:24] or "step"

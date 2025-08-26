@@ -121,6 +121,7 @@ Should you commit these folders?
 - `scripts/test_llm_env.py` → launches the env and drives it with OpenAI Responses API (`gpt-5`).
 - `scripts/build_catalog.py` → scans DAGs and builds a node vocabulary + summary in `catalog/` and docs.
 - `scripts/compose_dag.py` → composes realistic synthetic DAGs from the vocabulary (see `docs/composing-from-vocab.md`).
+- `scripts/sample_dags.py` → samples DAGs by size/keywords/categories for benchmarks or demos.
 
 ### Notes
 - Multiple valid rollouts exist (partial‑order constraints). Use server sessions to branch and explore.
