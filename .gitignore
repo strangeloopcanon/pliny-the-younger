@@ -199,7 +199,8 @@ dags/*
 !dags/.gitkeep
 !dags/galaxy/
 !dags/galaxy/smoke-test.json
-!dags/synthetic/
+!dags/galaxy/**
+!dags/synthetic/**
 
 # Allow tracking the Python package at repo root named 'env/' (not a virtualenv)
 !env/
