@@ -1,5 +1,15 @@
 ## Pliny the Younger — Workflow DAG Play Environment
 
+### Getting Started (Compose + Sample)
+- Compose a branchy example and run it:
+  - `python scripts/compose_dag.py --recipe variant-calling --branchy --num-branches 3 --out dags/synthetic/variant_branchy.json`
+  - `python scripts/run_env_cli.py dags/synthetic/variant_branchy.json`
+- Drive with an LLM (ensure `OPENAI_API_KEY`):
+  - `python scripts/test_llm_env.py --dag dags/synthetic/variant_branchy.json --model gpt-5`
+- Sample existing DAGs by category and size:
+  - `python scripts/sample_dags.py --min-nodes 15 --max-nodes 40 --categories "Alignment,Variant calling" --limit 10 --format json`
+
+
 A lightweight, file‑backed environment for interacting with real Galaxy workflow DAGs. It enforces dependency constraints, simulates tool outputs as dummy files, and exposes:
 
 - a simple CLI for interactive play, and
