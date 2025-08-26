@@ -123,6 +123,15 @@ Should you commit these folders?
 - `scripts/compose_dag.py` → composes realistic synthetic DAGs from the vocabulary (see `docs/composing-from-vocab.md`).
 - `scripts/sample_dags.py` → samples DAGs by size/keywords/categories for benchmarks or demos.
 
+### Synthetic DAGs (Compose + Sample)
+- Compose realistic pipelines from the node vocabulary:
+  - Linear: `python scripts/compose_dag.py --recipe variant-calling --out dags/synthetic/variant.json`
+  - Branchy (fan‑out/fan‑in): `python scripts/compose_dag.py --recipe variant-calling --branchy --num-branches 3 --out dags/synthetic/variant_branchy.json`
+  - Profile from a real DAG: `python scripts/compose_dag.py --profile-dag dags/galaxy/wfhub_612__v12.json --out dags/synthetic/profiled.json`
+- Sample existing DAGs for demos/benchmarks:
+  - `python scripts/sample_dags.py --min-nodes 15 --max-nodes 40 --categories "Alignment,Variant calling" --limit 10 --format json`
+- See `docs/composing-from-vocab.md` for details. Synthetic DAGs are written to `dags/synthetic/`.
+
 ### Notes
 - Multiple valid rollouts exist (partial‑order constraints). Use server sessions to branch and explore.
 - Outputs are named by tool keywords (e.g., `aligned.bam`, `variants.vcf`, `report.html`).

@@ -1,4 +1,4 @@
-Generated DAG JSONs live here (gitignored by default). Keep your DAGs locally; do not commit them.
+Generated DAG JSONs live here. A large set of Galaxy DAGs is included for convenience, and synthetic examples may also be tracked under `dags/synthetic/`.
 
 Galaxy DAGs (recommended first):
 - Convert all harvested .ga files:
@@ -14,5 +14,6 @@ Nextflow DAGs (optional, requires Nextflow + Java):
 - Output files: dags/nextflow/*.json, dags/nextflow_nfcore/*.json
 
 Notes:
-- DAGs are re-creatable, but you don’t need to rebuild if you already have them locally.
-- Use scripts/build_catalog.py to summarize DAG sizes.
+- DAGs are re-creatable from harvest, but you don’t need to rebuild if you already have them locally.
+- Use `scripts/build_catalog.py` to summarize DAG sizes and build a node vocabulary.
+- Compose new synthetic DAGs from the vocabulary with `scripts/compose_dag.py` (see `docs/composing-from-vocab.md`).
