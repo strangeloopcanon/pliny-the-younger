@@ -73,6 +73,13 @@ Saved trace: traces/wfhub_612__v12__YYYYMMDD_HHMMSS.json
 {"error": "node 2 not runnable (dependencies incomplete)", "reward": -1}
 ```
 
+- Request examples:
+
+```
+{"method":"run_step","params":{"id": 14}}
+{"method":"run_step","params":{"id": 27, "fail_rate": 0.05}}
+```
+
 ### Integrating Into pliny‑the‑elder
 - Recommended: call the JSON‑RPC server as a subprocess and send line‑delimited JSON.
 - Or import directly:
