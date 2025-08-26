@@ -60,6 +60,19 @@ Saved trace: traces/wfhub_612__v12__YYYYMMDD_HHMMSS.json
 
 - Each `run_step` also returns a numeric `reward` via the JSON‑RPC server: `+1` for a valid step, `0` when the workflow completes, and `-1` for invalid actions.
 
+#### JSON‑RPC Response Shape (Reward)
+- Successful `run_step` (reward separated at top level):
+
+```
+{"result": {"ok": true, "created": ["n1/outputs/first.txt"], "done": 1, "total": 2}, "reward": 1}
+```
+
+- Invalid `run_step` (error with negative reward):
+
+```
+{"error": "node 2 not runnable (dependencies incomplete)", "reward": -1}
+```
+
 ### Integrating Into pliny‑the‑elder
 - Recommended: call the JSON‑RPC server as a subprocess and send line‑delimited JSON.
 - Or import directly:
