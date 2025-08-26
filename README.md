@@ -119,6 +119,8 @@ Should you commit these folders?
 - `scripts/build_galaxy_dags.py` → reads `harvest/.../*.ga`, writes DAG JSONs into `dags/galaxy/` (local only).
 - `scripts/run_env_cli.py` / `scripts/mcp_server.py` → load DAGs from `dags/galaxy/` and “play” them.
 - `scripts/test_llm_env.py` → launches the env and drives it with OpenAI Responses API (`gpt-5`).
+- `scripts/build_catalog.py` → scans DAGs and builds a node vocabulary + summary in `catalog/` and docs.
+- `scripts/compose_dag.py` → composes realistic synthetic DAGs from the vocabulary (see `docs/composing-from-vocab.md`).
 
 ### Notes
 - Multiple valid rollouts exist (partial‑order constraints). Use server sessions to branch and explore.
