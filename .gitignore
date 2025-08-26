@@ -194,9 +194,13 @@ harvest/*
 !harvest/README.md
 !harvest/.gitkeep
 
+# DAG files - ignore all but keep structure and specific files
 dags/*
 !dags/README.md
 !dags/.gitkeep
+!dags/galaxy/
+!dags/synthetic/
+dags/galaxy/*.json
 !dags/galaxy/smoke-test.json
 !dags/synthetic/**
 
