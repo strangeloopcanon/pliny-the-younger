@@ -8,8 +8,10 @@ These composed DAGs follow common stage patterns (e.g., QC → Trim → Align �
    - `python scripts/build_catalog.py`
    - Generates `catalog/node_vocab.json` with a tool/label vocabulary.
 2. Compose a DAG from stages or a recipe:
-   - `python scripts/compose_dag.py --recipe variant-calling --out dags/synthetic/variant.json`
-   - `python scripts/compose_dag.py --stages qc,trim,align,variant,report --out dags/synthetic/v1.json`
+   - Linear: `python scripts/compose_dag.py --recipe variant-calling --out dags/synthetic/variant.json`
+   - Custom: `python scripts/compose_dag.py --stages qc,trim,align,variant,report --out dags/synthetic/v1.json`
+   - Branchy: `python scripts/compose_dag.py --recipe variant-calling --branchy --num-branches 3 --out dags/synthetic/variant_branchy.json`
+   - Profiled: `python scripts/compose_dag.py --profile-dag dags/galaxy/wfhub_612__v12.json --out dags/synthetic/profiled.json`
 
 If `catalog/node_vocab.json` is missing, the composer scans `dags/galaxy/*.json` instead.
 
@@ -23,6 +25,15 @@ If `catalog/node_vocab.json` is missing, the composer scans `dags/galaxy/*.json`
 
 You can also pass a custom `--stages` list. Stage names are matched to the vocabulary using keywords (e.g., `trim` → `cutadapt`, `trimgalore`, `fastp`).
 
+## Branchy Composition
+- Use `--branchy` to create parallel branches with a merge and tail.
+- Control branch width with `--num-branches` and per-branch body with `--branch-stages`.
+- Without `--branch-stages`, the composer splits the chosen recipe into trunk/body/tail segments and uses the body for each branch.
+
+## Profiling From a Real DAG
+- `--profile-dag <path>` extracts a coarse stage sequence by topological order and label→stage mapping.
+- Combine with `--branchy` to split mid-pipeline into parallel branches, then merge and report.
+
 ## Using With the Environment
 - Load the composed DAG with the CLI or server:
   - `python scripts/run_env_cli.py dags/synthetic/variant.json`
@@ -34,4 +45,3 @@ You can also pass a custom `--stages` list. Stage names are matched to the vocab
 - The environment simulates outputs per node (files are created under `runs/`).
 - You can simulate stochastic failures via the JSON-RPC server: `{"method":"run_step","params":{"id": 7, "fail_rate": 0.1}}`.
 - Synthetic DAGs are written under `dags/synthetic/` (ignored by Git by default).
-

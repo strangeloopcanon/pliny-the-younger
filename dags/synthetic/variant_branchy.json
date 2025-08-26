@@ -1,0 +1,37 @@
+{
+  "meta": {"source": "synthetic", "note": "branchy example"},
+  "nodes": [
+    {"id": 1, "label": "Combined MultiQC without additional QC", "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy0", "type": "tool"},
+    {"id": 2, "label": "Trim and filter reads - fastp", "tool_id": "2ed2445df255451a", "type": "tool"},
+    {"id": 3, "label": "Concatenate DR profiles in a single table", "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/0.1.1", "type": "tool"},
+    {"id": 4, "label": "Advanced Cut", "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/9.5+galaxy2", "type": "tool"},
+    {"id": 5, "label": "All LoH events report", "tool_id": "__EXTRACT_DATASET__", "type": "tool"},
+    {"id": 6, "label": "fastp", "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.20.1+galaxy0", "type": "tool"},
+    {"id": 7, "label": "Bowtie2", "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.3+galaxy1", "type": "tool"},
+    {"id": 8, "label": "Sort pairs and index", "tool_id": "toolshed.g2.bx.psu.edu/repos/lldelisle/cooler_csort_tabix/cooler_csort_tabix/0.9.3+galaxy1", "type": "tool"},
+    {"id": 9, "label": "FreeBayes", "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/freebayes/freebayes/1.3.6+galaxy0", "type": "tool"},
+    {"id": 10, "label": "Trim and filter reads - fastp", "tool_id": "2ed2445df255451a", "type": "tool"},
+    {"id": 11, "label": "Merge Cutadapt reports", "tool_id": "__MERGE_COLLECTION__", "type": "tool"},
+    {"id": 12, "label": "Advanced Cut", "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/9.5+galaxy2", "type": "tool"},
+    {"id": 13, "label": "Annotating-INDEL", "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.3", "type": "tool"},
+    {"id": 14, "label": "Merge", "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/merge/gops_merge_1/1.0.0", "type": "tool"},
+    {"id": 15, "label": "MultiQC", "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.9+galaxy1", "type": "tool"}
+  ],
+  "edges": [
+    {"from": 1, "to": 2},
+    {"from": 2, "to": 3},
+    {"from": 3, "to": 4},
+    {"from": 4, "to": 5},
+    {"from": 5, "to": 6},
+    {"from": 6, "to": 7},
+    {"from": 7, "to": 8},
+    {"from": 8, "to": 9},
+    {"from": 5, "to": 10},
+    {"from": 10, "to": 11},
+    {"from": 11, "to": 12},
+    {"from": 12, "to": 13},
+    {"from": 9, "to": 14},
+    {"from": 13, "to": 14},
+    {"from": 14, "to": 15}
+  ]
+}

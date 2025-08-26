@@ -199,6 +199,7 @@ dags/*
 !dags/.gitkeep
 !dags/galaxy/
 !dags/galaxy/smoke-test.json
+!dags/synthetic/
 
 # Allow tracking the Python package at repo root named 'env/' (not a virtualenv)
 !env/
@@ -209,4 +210,3 @@ work/
 *.dot
 
 # Catalogs and manifests (keep locally unless curated)
-catalog/
