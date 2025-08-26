@@ -111,9 +111,11 @@ Plan vs. step‑by‑step:
 - Optional: you can extend the server to accept `{ "action":"plan", "ids": [..] }`, execute until blocked, then re‑prompt — useful if you prefer multi‑step planning.
 
 ### Data Policy: harvest/ and dags/
-- These directories can be very large and are intentionally not committed. You should keep your harvested `.ga` files (under `harvest/`) and generated DAG JSONs (under `dags/`) locally.
-- “Regenerate data” in docs means: if setting up on a fresh machine, you can re‑run the provided scripts to reconstruct local data. If you already have them, you do not need to rerun.
-- For sharing across machines, consider zipping curated subsets and distributing as release artifacts, not via Git.
+- These directories can be very large. We do not commit the full DAG corpus.
+- Tracked under `dags/`: only `galaxy/smoke-test.json` (for tests) and curated synthetic examples under `dags/synthetic/`.
+- Keep harvested `.ga` files (under `harvest/`) and the full generated DAG JSONs (under `dags/galaxy/`) locally.
+- “Regenerate data” in docs means: if setting up on a fresh machine, you can run the provided scripts to reconstruct local data. If you already have them, you do not need to rerun.
+- For sharing the full corpus, publish as a release artifact or separate data repo with a manifest (recommended) instead of pushing to Git.
 
 ### Data Flow (Galaxy)
 - Harvest: `scripts/fetch_workflowhub_ga.py` → writes `.ga` to `harvest/workflowhub/ga/` and a `ga_manifest.json`.
