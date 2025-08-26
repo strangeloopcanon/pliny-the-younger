@@ -33,6 +33,33 @@ A lightweight, file‑backed environment for interacting with real Galaxy workfl
   - Auto‑selects a DAG (≥10 nodes) or pass `--dag <path>`.
   - Saves rollout trace under `traces/` (gitignored).
 
+### Example LLM Rollout
+- Real run using `gpt-5-mini` with strict JSON schema on a ≥20‑node Galaxy DAG.
+- Command: `python scripts/test_llm_env.py --dag dags/galaxy/wfhub_612__v12.json --max-steps 15 --model gpt-5-mini --strict-json`.
+- Excerpt of outputs from a valid rollout (partial order means steps need not be strictly sequential):
+
+```
+Using DAG: dags/galaxy/wfhub_612__v12.json
+Ran step 2; created: ['n2/outputs/pacbio_reads_collection.txt', 'n2/outputs/step.log']
+Ran step 14; created: ['n14/outputs/trimmed.fastq', 'n14/outputs/step.log']
+Ran step 5; created: ['n5/outputs/bits_for_hifiasm_bloom_f.txt', 'n5/outputs/step.log']
+Ran step 7; created: ['n7/outputs/genomescope_model_parame.txt', 'n7/outputs/step.log']
+Ran step 16; created: ['n16/outputs/pick_parameter_value.txt', 'n16/outputs/step.log']
+Ran step 17; created: ['n17/outputs/compute.txt', 'n17/outputs/step.log']
+Ran step 21; created: ['n21/outputs/cut.txt', 'n21/outputs/step.log']
+Ran step 23; created: ['n23/outputs/parse_parameter_value.txt', 'n23/outputs/step.log']
+Ran step 6; created: ['n6/outputs/homozygous_read_coverage.txt', 'n6/outputs/step.log']
+Ran step 25; created: ['n25/outputs/homozygous_read_coverage.txt', 'n25/outputs/step.log']
+Ran step 27; created: ['n27/outputs/hifiasm.txt', 'n27/outputs/step.log']
+Ran step 33; created: ['n33/outputs/gfastats.txt', 'n33/outputs/step.log']
+Ran step 3; created: ['n3/outputs/meryl_database.txt', 'n3/outputs/step.log']
+Ran step 34; created: ['n34/outputs/gfastats.txt', 'n34/outputs/step.log']
+Ran step 41; created: ['n41/outputs/merqury.txt', 'n41/outputs/step.log']
+Saved trace: traces/wfhub_612__v12__YYYYMMDD_HHMMSS.json
+```
+
+- Each `run_step` also returns a numeric `reward` via the JSON‑RPC server: `+1` for a valid step, `0` when the workflow completes, and `-1` for invalid actions.
+
 ### Integrating Into pliny‑the‑elder
 - Recommended: call the JSON‑RPC server as a subprocess and send line‑delimited JSON.
 - Or import directly:

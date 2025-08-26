@@ -1,7 +1,7 @@
 import json
 import os
 import time
-from typing import Dict, List, Optional, Set, Tuple
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 from .simulators import simulate_node
 
@@ -58,7 +58,7 @@ class GalaxyDAGEnv:
         r.sort()
         return r
 
-    def step(self, node_id: int) -> Dict:
+    def step(self, node_id: int, fail_rate: float = 0.0) -> Dict[str, Any]:
         if node_id not in self.nodes:
             return {"ok": False, "error": f"unknown node {node_id}", "reward": -1}
         if node_id not in self.runnable():
@@ -89,7 +89,12 @@ class GalaxyDAGEnv:
                         shutil.copyfile(src, dst)
                     except Exception:
                         pass
-        created = simulate_node(label, node_id, self.run_dir, indir, outdir)
+        try:
+            created = simulate_node(
+                label, node_id, self.run_dir, indir, outdir, fail_rate=fail_rate
+            )
+        except Exception as e:
+            return {"ok": False, "error": str(e), "reward": -1}
         self.created[node_id] = created
         self.done.add(node_id)
         self.history.append(node_id)

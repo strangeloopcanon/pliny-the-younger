@@ -1,7 +1,7 @@
 import json
 import subprocess
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 
 
 class EnvClient:
@@ -27,7 +27,10 @@ class EnvClient:
         if self.proc is not None:
             return
         self.proc = subprocess.Popen(
-            ["python", self.server], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True
+            ["python", self.server],
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            text=True,
         )
 
     def stop(self):
@@ -40,7 +43,7 @@ class EnvClient:
 
     def _call(self, method: str, params: Optional[Dict[str, Any]] = None) -> Any:
         assert self.proc and self.proc.stdin and self.proc.stdout, "server not started"
-        req = {"method": method}
+        req: Dict[str, Any] = {"method": method}
         if params:
             req["params"] = params
         self.proc.stdin.write(json.dumps(req) + "\n")
@@ -72,8 +75,14 @@ class EnvClient:
     def list_runnable(self):
         return self._call("list_runnable")
 
-    def run_step(self, node_id: int):
-        return self._call("run_step", {"id": node_id})
+    def run_step(self, node_id: int, fail_rate: float = 0.0):
+        params: Dict[str, Any] = {"id": node_id}
+        if fail_rate:
+            params["fail_rate"] = fail_rate
+        return self._call("run_step", params)
+
+    def plan(self, ids: List[int]):
+        return self._call("plan", {"ids": ids})
 
     def state(self):
         return self._call("state")
@@ -96,4 +105,3 @@ class EnvClient:
     def save_trace(self, path: str):
         Path(path).parent.mkdir(parents=True, exist_ok=True)
         return self._call("save_trace", {"path": path})
-
