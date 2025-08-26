@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1421__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "HEK_Ecoli_exp_design.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "iRTassays.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "FASTA collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "DDA_data collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 4,
+      "label": "MaxQuant",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/maxquant/maxquant/1.6.10.43+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "diapysef library generation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/diapysef/diapysef/0.3.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "OpenSwathAssayGenerator",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathassaygenerator/OpenSwathAssayGenerator/2.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "OpenSwathDecoyGenerator",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathdecoygenerator/OpenSwathDecoyGenerator/2.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "TargetedFileConverter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_targetedfileconverter/TargetedFileConverter/2.5+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    }
+  ]
+}

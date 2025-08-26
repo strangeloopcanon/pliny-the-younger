@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1462__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "PyProphet MSstats input",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Comparison matrix",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "MSstats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msstats/msstats/3.20.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Histogram",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/histogram/histogram_rpy/1.0.4",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

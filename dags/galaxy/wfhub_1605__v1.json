@@ -1,0 +1,456 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1605__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "pancan_rnaseq_freeze.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "pancan_mutation_freeze.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 10,
+      "label": "GSE69822_pi3k_sign.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 11,
+      "label": "GSE69822_pi3k_trans.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 12,
+      "label": "GDSC_CCLE_common_mut_cnv_binary.tsv.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 13,
+      "label": "ccle_rnaseq_genes_rpkm_20180929_mod.tsv.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 14,
+      "label": "GDSC_EXP_CCLE_converted_name.tsv.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 15,
+      "label": "CCLE_MUT_CNA_AMP_DEL_binary_Revealer.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 16,
+      "label": "compounds_of_interest.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 17,
+      "label": "cosmic_cancer_classification.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 18,
+      "label": "path_rtk_ras_pi3k_genes.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 19,
+      "label": "PAPAA: PanCancer classifier",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_classifier/pancancer_classifier/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "copy_number_loss_status.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 20,
+      "label": "PAPAA: PanCancer within disease analysis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_within_disease_analysis/pancancer_within_disease_analysis/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "PAPAA: PanCancer apply weights",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_apply_weights/pancancer_apply_weights/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "PAPAA: PanCancer external sample status prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_external_sample_status_prediction/pancancer_external_sample_status_prediction/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "PAPAA: PanCancer compare within models",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_compare_within_models/pancancer_compare_within_models/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "PAPAA: PanCancer visualize decisions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_visualize_decisions/pancancer_visualize_decisions/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "PAPAA: PanCancer alternative genes pathwaymapper",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_alternative_genes_pathwaymapper/pancancer_alternative_genes_pathwaymapper/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "PAPAA: PanCancer map mutation class",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_map_mutation_class/pancancer_map_mutation_class/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "PAPAA: PanCancer pathway count heatmaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_pathway_count_heatmaps/pancancer_pathway_count_heatmaps/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "PAPAA: PanCancer targene summary figures",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_targene_summary_figures/pancancer_targene_summary_figures/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "PAPAA: PanCancer targene cell line predictions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_targene_cell_line_predictions/pancancer_targene_cell_line_predictions/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "copy_number_gain_status.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 30,
+      "label": "PAPAA: PanCancer targene pharmacology",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/vijay/pancancer_targene_pharmacology/pancancer_targene_pharmacology/0.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "mutation_burden_freeze.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "sample_freeze.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "mc3.v0.2.8.PUBLIC.maf",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "CCLE_DepMap_18Q1_maf_20180207.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 8,
+      "label": "gdsc1_ccle_pharm_fitted_dose_data.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 9,
+      "label": "gdsc2_ccle_pharm_fitted_dose_data.txt",
+      "tool_id": null,
+      "type": "data_input"
+    }
+  ],
+  "edges": [
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 3,
+      "to": 19
+    },
+    {
+      "from": 2,
+      "to": 19
+    },
+    {
+      "from": 1,
+      "to": 19
+    },
+    {
+      "from": 4,
+      "to": 19
+    },
+    {
+      "from": 5,
+      "to": 19
+    },
+    {
+      "from": 0,
+      "to": 19
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 3,
+      "to": 20
+    },
+    {
+      "from": 2,
+      "to": 20
+    },
+    {
+      "from": 1,
+      "to": 20
+    },
+    {
+      "from": 4,
+      "to": 20
+    },
+    {
+      "from": 5,
+      "to": 20
+    },
+    {
+      "from": 0,
+      "to": 20
+    },
+    {
+      "from": 17,
+      "to": 21
+    },
+    {
+      "from": 3,
+      "to": 21
+    },
+    {
+      "from": 2,
+      "to": 21
+    },
+    {
+      "from": 1,
+      "to": 21
+    },
+    {
+      "from": 4,
+      "to": 21
+    },
+    {
+      "from": 5,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 0,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 11,
+      "to": 22
+    },
+    {
+      "from": 10,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 20,
+      "to": 23
+    },
+    {
+      "from": 21,
+      "to": 24
+    },
+    {
+      "from": 21,
+      "to": 25
+    },
+    {
+      "from": 3,
+      "to": 25
+    },
+    {
+      "from": 2,
+      "to": 25
+    },
+    {
+      "from": 1,
+      "to": 25
+    },
+    {
+      "from": 5,
+      "to": 25
+    },
+    {
+      "from": 18,
+      "to": 25
+    },
+    {
+      "from": 21,
+      "to": 26
+    },
+    {
+      "from": 3,
+      "to": 26
+    },
+    {
+      "from": 2,
+      "to": 26
+    },
+    {
+      "from": 6,
+      "to": 26
+    },
+    {
+      "from": 18,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 27
+    },
+    {
+      "from": 21,
+      "to": 27
+    },
+    {
+      "from": 17,
+      "to": 27
+    },
+    {
+      "from": 3,
+      "to": 27
+    },
+    {
+      "from": 2,
+      "to": 27
+    },
+    {
+      "from": 1,
+      "to": 27
+    },
+    {
+      "from": 4,
+      "to": 27
+    },
+    {
+      "from": 5,
+      "to": 27
+    },
+    {
+      "from": 18,
+      "to": 27
+    },
+    {
+      "from": 0,
+      "to": 27
+    },
+    {
+      "from": 25,
+      "to": 28
+    },
+    {
+      "from": 19,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 28
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 7,
+      "to": 29
+    },
+    {
+      "from": 15,
+      "to": 29
+    },
+    {
+      "from": 13,
+      "to": 29
+    },
+    {
+      "from": 19,
+      "to": 29
+    },
+    {
+      "from": 8,
+      "to": 29
+    },
+    {
+      "from": 9,
+      "to": 29
+    },
+    {
+      "from": 12,
+      "to": 29
+    },
+    {
+      "from": 14,
+      "to": 29
+    },
+    {
+      "from": 18,
+      "to": 29
+    },
+    {
+      "from": 16,
+      "to": 30
+    },
+    {
+      "from": 29,
+      "to": 30
+    }
+  ]
+}

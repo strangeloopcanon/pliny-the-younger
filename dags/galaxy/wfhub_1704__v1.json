@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1704__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "CSV to Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/mnhn65mo/csv_to_tabular/csv2tab_R/0.1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Count",
+      "tool_id": "Count1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Count",
+      "tool_id": "Count1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Merge Columns",
+      "tool_id": "mergeCols1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Merge Columns",
+      "tool_id": "mergeCols1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Paste",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Count",
+      "tool_id": "Count1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Tabular to CSV",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/mnhn65mo/tabular_to_csv/tab2csv_R/0.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Tabular to CSV",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/mnhn65mo/tabular_to_csv/tab2csv_R/0.1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Flight curve",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/mnhn65mo/regionalgam/flight-curve/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Flight curve",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/mnhn65mo/regionalgam/flight-curve/1.0.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 9,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    }
+  ]
+}

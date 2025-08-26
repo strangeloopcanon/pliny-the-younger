@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_227__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Assembly to be polished",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "long reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "minimap setting (for long reads) ",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "Minimap2: map long reads to assembly",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.20+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Racon: polish 1",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/racon/racon/1.4.13",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Minimap2: map long reads to polished assembly 1",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.20+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Racon: polish 2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/racon/racon/1.4.13",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Minimap2: map long reads to polished assembly 2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.20+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Racon: polish 3",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/racon/racon/1.4.13",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Minimap2: map long reads to polished assembly 3",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.20+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Racon: polish 4",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/racon/racon/1.4.13",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 10
+    }
+  ]
+}

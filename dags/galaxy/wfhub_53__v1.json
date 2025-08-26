@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_53__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "fast5-Signals-Raw.tar.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Kraken2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.0.8_beta+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Reverse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_reverse/datamash_reverse/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Replace Text",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Krona pie chart",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/crs4/taxonomy_krona_chart/taxonomy_krona_chart/2.6.1.1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    }
+  ]
+}

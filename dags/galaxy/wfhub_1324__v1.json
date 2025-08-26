@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1324__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "strandedness",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "Genome assembly",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Genome annotation",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Alignments from RNA-seq",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Map parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/map_param_value/map_param_value/0.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "gffread",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Assembly step with StringTie",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/stringtie/stringtie/2.2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "lncRNA annotation step with FEELnc",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/feelnc/feelnc/0.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Concatenation step",
+      "tool_id": "cat1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    }
+  ]
+}

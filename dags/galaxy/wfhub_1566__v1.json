@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1566__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 8,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 9,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.68",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.68",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "bwameth",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bwameth/bwameth/0.2.0.3",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Replace column",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/replace_column_by_key_value_file/replace_column_with_key_value_file/0.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "metilene",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/metilene/metilene/0.2.6.1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "MethylDackel",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/pileometh/pileometh/0.3.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "MethylDackel",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/pileometh/pileometh/0.3.0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Select last",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_tail_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Select last",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_tail_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "computeMatrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/deeptools_compute_matrix/deeptools_compute_matrix/2.5.1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "computeMatrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/deeptools_compute_matrix/deeptools_compute_matrix/2.5.1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "plotProfile",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/deeptools_plot_profile/deeptools_plot_profile/2.5.1.1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 0,
+      "to": 11
+    },
+    {
+      "from": 1,
+      "to": 11
+    },
+    {
+      "from": 3,
+      "to": 12
+    },
+    {
+      "from": 4,
+      "to": 12
+    },
+    {
+      "from": 2,
+      "to": 13
+    },
+    {
+      "from": 5,
+      "to": 13
+    },
+    {
+      "from": 3,
+      "to": 13
+    },
+    {
+      "from": 8,
+      "to": 13
+    },
+    {
+      "from": 7,
+      "to": 13
+    },
+    {
+      "from": 6,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 11,
+      "to": 15
+    },
+    {
+      "from": 12,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 2,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 2,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    }
+  ]
+}

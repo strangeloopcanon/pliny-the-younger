@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_407__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input dataset collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "SeqSero - raw allele",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqsero2/seqsero2/1.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Unzip collection",
+      "tool_id": "__UNZIP_COLLECTION__",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "BBTools: BBduk",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bbtools_bbduk/bbtools_bbduk/39.01+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Map with KMA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/kma/kma_map/1.2.21+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "SeqSero - raw k-mer",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqsero2/seqsero2/1.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "SRST2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/srst2/srst2/0.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "BBTools: Tadpole",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bbtools_tadpole/bbtools_tadpole/39.01+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "hamronize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_tool/hamronize_tool/1.0.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "SPAdes + pilon",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/shovill/shovill/1.1.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "SKESA + pilon",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/shovill/shovill/1.1.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "hamronize: summarize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_summarize/hamronize_summarize/1.0.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "SeqSero2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqsero2/seqsero2/1.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "sistr_cmd",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/sistr_cmd/sistr_cmd/1.1.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "MOB-Recon",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/mob_suite/mob_recon/3.0.3+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    }
+  ]
+}

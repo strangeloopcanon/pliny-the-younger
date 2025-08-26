@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_521__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Sequence Reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Reference genome",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Primer BED file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Minimum read length",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Maximum read length",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "Medaka model",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "NanoPlot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/nanoplot/nanoplot/1.41.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Read It and Keep",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/read_it_and_keep/read_it_and_keep/0.2.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "ARTIC guppyplex",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/artic_guppyplex/artic_guppyplex/1.2.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "NanoPlot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/nanoplot/nanoplot/1.41.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "ARTIC minion",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/artic_minion/artic_minion/1.2.1+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 10
+    },
+    {
+      "from": 2,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 10
+    }
+  ]
+}

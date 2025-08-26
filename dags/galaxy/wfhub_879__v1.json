@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_879__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "merged_transcriptomes.fasta",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "TransDecoder",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/transdecoder/transdecoder/5.5.0+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/5.5.0+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_142__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Convert BIOM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "BIOM metadata",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_add_metadata/biom_add_metadata/2.1.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_deseq2/phyloseq_DESeq2/1.22.3",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Phyloseq Richness",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_richness/phyloseq_richness/1.22.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Phyloseq Abundance plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_abundance_factor/phyloseq_abundance/1.22.3.3",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Phyloseq Abundance Taxonomy",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_abundance_taxonomy/phyloseq_taxonomy/1.22.3.3",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Symmetric Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_symmetric_plot/symmetricPlot/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Phyloseq Network Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_net/phyloseq_net/1.24.2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 7
+    }
+  ]
+}

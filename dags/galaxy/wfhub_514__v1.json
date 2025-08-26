@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_514__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "matrix.mtx",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "genes.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "barcodes.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Sample ID",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Mitochondrial Prefix",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "MinCountPerCell",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "MinGenesPerCell",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "MaxMTpc",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "scRNAseq: Load counts matrix",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 9,
+      "label": "scRNAseq_CellQC",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 10,
+      "label": "scRNAseq_QCtoBasicProcessing",
+      "tool_id": null,
+      "type": "subworkflow"
+    }
+  ],
+  "edges": [
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1395__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Raw reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "header",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Sort collection",
+      "tool_id": "__SORTLIST__",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "dada2: filterAndTrim",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_filterandtrim/dada2_filterAndTrim/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "dada2: plotQualityProfile",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_plotqualityprofile/dada2_plotQualityProfile/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Unzip collection",
+      "tool_id": "__UNZIP_COLLECTION__",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "dada2: plotQualityProfile",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_plotqualityprofile/dada2_plotQualityProfile/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "dada2: learnErrors",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_learnerrors/dada2_learnErrors/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "dada2: learnErrors",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_learnerrors/dada2_learnErrors/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "dada2: dada",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_dada/dada2_dada/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "dada2: dada",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_dada/dada2_dada/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "dada2: mergePairs",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_mergepairs/dada2_mergePairs/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "dada2: makeSequenceTable",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_makesequencetable/dada2_makeSequenceTable/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Replace Text",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/9.5+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "dada2: removeBimeraDenovo",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_removebimeradenovo/dada2_removeBimeraDenovo/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Select first",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_head_tool/9.5+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "dada2: sequence counts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_seqcounts/dada2_seqCounts/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "dada2: assignTaxonomy and addSpecies",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/dada2_assigntaxonomyaddspecies/dada2_assignTaxonomyAddspecies/1.34.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Replace Text",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_column/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Create phyloseq object",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/phyloseq_from_dada2/phyloseq_from_dada2/1.50.0+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 5,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 3,
+      "to": 17
+    },
+    {
+      "from": 9,
+      "to": 17
+    },
+    {
+      "from": 10,
+      "to": 17
+    },
+    {
+      "from": 11,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 18
+    },
+    {
+      "from": 16,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 1,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 15,
+      "to": 22
+    },
+    {
+      "from": 18,
+      "to": 22
+    }
+  ]
+}

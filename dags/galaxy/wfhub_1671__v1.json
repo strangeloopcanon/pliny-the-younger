@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1671__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "blockclust_input",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Samtools sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_sort/samtools_sort/2.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "BlockClust",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/blockclust/blockclust/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "blockbuster",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/blockbuster/blockbuster/0.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "BlockClust",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/blockclust/blockclust/1.1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

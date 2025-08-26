@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1687__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Get species occurrences data",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/spocc_occ/spocc_occ/0.9.0",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Wallace",
+      "tool_id": "interactive_tool_wallace",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Cut",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Convert tabular to CSV",
+      "tool_id": "tabular_to_csv",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/1.1.2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

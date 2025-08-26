@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_888__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Spectral library file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "MSMetaEnhancer: collect InChi using pubchem",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/msmetaenhancer/msmetaenhancer/0.4.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "MSMetaEnhancer: collect Isomeric_smiles from IDSM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/msmetaenhancer/msmetaenhancer/0.4.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "MSMetaEnhancer: collect MW using RDkit",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/msmetaenhancer/msmetaenhancer/0.4.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Replace ISOMERIC_SMILES TO SMILES",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/1.1.4",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Replace MW TO PARENT_MASS",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/1.1.4",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Matchms Filtering: require Inchi and Smile",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_filtering/matchms_filtering/0.24.0+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Metadata export",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_metadata_export/matchms_metadata_export/0.24.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Convert CSV to tabular",
+      "tool_id": "csv_to_tabular",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Extract smiles column",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/column_remove_by_header/column_remove_by_header/1.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Convert tabular to CSV",
+      "tool_id": "tabular_to_csv",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Remove coordination complexes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/rem_complex/rem_complex/1.0.0+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Subset spectra based of rem_complex output",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_subsetting/matchms_subsetting/0.24.0+galaxy5",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Matchms remove key: remove existing ionmode key",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_remove_key/matchms_remove_key/0.24.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Matchms remove key: remove existing adduct key",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_remove_key/matchms_remove_key/0.24.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Matchms remove key: remove existing precursor_mz key",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_remove_key/matchms_remove_key/0.25.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Matchms add key: add ionmode key",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_add_key/matchms_add_key/0.24.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Matchms add key: add adduct key",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_add_key/matchms_add_key/0.24.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Matchms filtering: add precursor_mz",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_filtering/matchms_filtering/0.25.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "matchms convert to riken",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/matchms_convert/matchms_convert/0.24.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "RECETOX MsFinder",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/recetox_msfinder/recetox_msfinder/v3.5.2+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "use theoretical m/z values",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/use_theoretical_mz_annotations/use_theoretical_mz_annotations/1.0.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    }
+  ]
+}

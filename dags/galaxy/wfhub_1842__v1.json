@@ -1,0 +1,548 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1842__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Processed sequences",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Clan information file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "cmsearch",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/infernal/infernal_cmsearch/1.1.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "CMsearch deoverlap",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/cmsearch_deoverlap/cmsearch_deoverlap/0.08+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Query Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/query_tabular/query_tabular/3.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "SSU BED forward",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "SSU BED reverse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "LSU BED forward",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "LSU BED reverse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "SSU BED",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/concat/gops_concat_1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "LSU BED",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/concat/gops_concat_1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Concatenate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/concat/gops_concat_1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Filter collection",
+      "tool_id": "__FILTER_FROM_FILE__",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Filter collection",
+      "tool_id": "__FILTER_FROM_FILE__",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "bedtools getfasta",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_getfastabed/2.31.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "bedtools getfasta",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_getfastabed/2.31.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "FASTA Width",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_formatter/cshl_fasta_formatter/1.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "FASTA Width",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_formatter/cshl_fasta_formatter/1.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "MAPseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mapseq/mapseq/2.1.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "MAPseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mapseq/mapseq/2.1.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Map empty/not empty collection to boolean ",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 37,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "Filter empty datasets",
+      "tool_id": "__FILTER_EMPTY_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Map empty/not empty collection to boolean ",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 41,
+      "label": "Map empty/not empty collection to boolean ",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 42,
+      "label": "Krona SSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/crs4/taxonomy_krona_chart/taxonomy_krona_chart/2.7.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Map empty/not empty collection to boolean ",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 44,
+      "label": "Krona LSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/crs4/taxonomy_krona_chart/taxonomy_krona_chart/2.7.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "HDF5 SSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.15+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "JSON SSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.15+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "HDF5 LSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.15+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "JSON LSU SILVA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.15+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 12,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 0,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 0,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 12,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 13,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 22
+    },
+    {
+      "from": 21,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 24
+    },
+    {
+      "from": 23,
+      "to": 25
+    },
+    {
+      "from": 23,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 27
+    },
+    {
+      "from": 23,
+      "to": 28
+    },
+    {
+      "from": 24,
+      "to": 29
+    },
+    {
+      "from": 24,
+      "to": 30
+    },
+    {
+      "from": 24,
+      "to": 31
+    },
+    {
+      "from": 24,
+      "to": 32
+    },
+    {
+      "from": 25,
+      "to": 33
+    },
+    {
+      "from": 26,
+      "to": 34
+    },
+    {
+      "from": 27,
+      "to": 35
+    },
+    {
+      "from": 28,
+      "to": 36
+    },
+    {
+      "from": 29,
+      "to": 37
+    },
+    {
+      "from": 30,
+      "to": 38
+    },
+    {
+      "from": 31,
+      "to": 39
+    },
+    {
+      "from": 32,
+      "to": 40
+    },
+    {
+      "from": 35,
+      "to": 41
+    },
+    {
+      "from": 28,
+      "to": 42
+    },
+    {
+      "from": 36,
+      "to": 42
+    },
+    {
+      "from": 39,
+      "to": 43
+    },
+    {
+      "from": 32,
+      "to": 44
+    },
+    {
+      "from": 40,
+      "to": 44
+    },
+    {
+      "from": 35,
+      "to": 45
+    },
+    {
+      "from": 41,
+      "to": 45
+    },
+    {
+      "from": 35,
+      "to": 46
+    },
+    {
+      "from": 41,
+      "to": 46
+    },
+    {
+      "from": 39,
+      "to": 47
+    },
+    {
+      "from": 43,
+      "to": 47
+    },
+    {
+      "from": 39,
+      "to": 48
+    },
+    {
+      "from": 43,
+      "to": 48
+    }
+  ]
+}

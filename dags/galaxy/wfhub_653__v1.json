@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_653__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Shared file from Make.shared",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Dist.shared",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_dist_shared/mothur_dist_shared/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Heatmap.sim",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_heatmap_sim/mothur_heatmap_sim/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Tree.shared",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_tree_shared/mothur_tree_shared/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Newick Display",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/newick_utils/newick_display/1.6+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    }
+  ]
+}

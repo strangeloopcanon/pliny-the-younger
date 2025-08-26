@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_558__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Fetch origin",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Fetch target",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "ExtractChain origin",
+      "tool_id": "biobb_structure_utils_extract_chain_ext",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "ExtractChain target",
+      "tool_id": "biobb_structure_utils_extract_chain_ext",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "RemoveMolecules origin",
+      "tool_id": "biobb_structure_utils_remove_molecules_ext",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "GodmdPrep",
+      "tool_id": "biobb_godmd_godmd_prep_ext",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "GodmdRun",
+      "tool_id": "biobb_godmd_godmd_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "CpptrajConvert",
+      "tool_id": "biobb_analysis_cpptraj_convert_ext",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ]
+}

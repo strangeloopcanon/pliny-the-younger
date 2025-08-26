@@ -79,7 +79,8 @@ class Server:
             nid = p.get("id")
             if nid is None:
                 return {"error": "missing id"}
-            return {"result": env.step(int(nid))}
+            res = env.step(int(nid))
+            return {"result": res, "reward": res.get("reward")}
         if m == "state":
             return {"result": env.state()}
         if m == "reset":

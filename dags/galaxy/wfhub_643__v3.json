@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_643__v3.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Bionano Data",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Estimated genome size - Parameter File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Input GFA",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Conflict resolution files",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Bionano Hybrid Scaffold",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/bionano_scaffold/bionano_scaffold/3.7.0+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "gfastats_data_prep",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 13,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Scatterplot with ggplot2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_point/ggplot2_point/3.4.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Scatterplot with ggplot2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_point/ggplot2_point/3.4.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    }
+  ]
+}

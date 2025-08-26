@@ -197,6 +197,8 @@ harvest/*
 dags/*
 !dags/README.md
 !dags/.gitkeep
+!dags/galaxy/
+!dags/galaxy/smoke-test.json
 
 # Allow tracking the Python package at repo root named 'env/' (not a virtualenv)
 !env/

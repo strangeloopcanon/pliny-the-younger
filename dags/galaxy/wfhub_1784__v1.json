@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1784__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Assembly dataset (constructs+fragments)",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "new sequences to domestication",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "DB Table Name",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "DB Column Contains Sequence For gb Files",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "DB Column Contains Annotation For gb Files",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "DB IDs Column Name",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "DB URI",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "Enable Save to DB",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "Get sequences Data From DB",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/seq_from_db/seq_form_db/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Sculpt Sequences",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/sculpt_sequences/sculpt_sequences/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Domestication Of New Parts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/domestication_of_new_parts/domestication_of_new_parts/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Cloning Simulation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/cloning_simulation/cloning_simulation/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Save Sequence Data In DB",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/seq_to_db/seq_to_db/0.2.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 0,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 7,
+      "to": 12
+    },
+    {
+      "from": 4,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 12
+    },
+    {
+      "from": 5,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "to": 12
+    },
+    {
+      "from": 2,
+      "to": 12
+    }
+  ]
+}

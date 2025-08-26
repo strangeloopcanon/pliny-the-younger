@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_68__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Forward reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Reverse read",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Filter_human_reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "fastp",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.19.5+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Any_SARS-CoV-2_reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Create assemblies with Unicycler",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/unicycler/unicycler/0.4.6.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "SPAdes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/spades/spades/3.12.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Keep_identical_reads_Unicycler",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Keep_identical_reads_SPAdes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 8
+    }
+  ]
+}

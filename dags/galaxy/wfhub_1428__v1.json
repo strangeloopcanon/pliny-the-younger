@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1428__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Cleaned Sequences",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Count Table",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Training set FASTA",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Training set Taxonomy",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Classify.seqs",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_classify_seqs/mothur_classify_seqs/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Remove.lineage",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_remove_lineage/mothur_remove_lineage/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Summary.seqs",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_summary_seqs/mothur_summary_seqs/1.39.5.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    }
+  ]
+}

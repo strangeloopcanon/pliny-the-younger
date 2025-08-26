@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1639__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "snippy",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snippy/snippy/3.2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "JBrowse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/jbrowse/jbrowse/0.7.0.3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    }
+  ]
+}

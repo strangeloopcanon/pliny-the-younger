@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1644__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "DRR187559_1",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "DRR187559_2",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Falco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Falco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/falco/falco/1.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "fastp",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Kraken2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/kraken2/kraken2/2.1.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Bracken",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bracken/est_abundance/2.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Recentrifuge",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/recentrifuge/recentrifuge/1.12.1+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    }
+  ]
+}

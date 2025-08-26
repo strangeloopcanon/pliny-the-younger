@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1433__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Quantified Peptides",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "MaxQuant Protein Groups",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "MaxQuant Evidence",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Annotation.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Comparison Matrix",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Unipept",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/unipept/unipept/4.5.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Microbial Proteins",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "MSstatsTMT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msstatstmt/msstatstmt/2.0.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "HUMAN-Proteins",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "MSstatsTMT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msstatstmt/msstatstmt/2.0.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 10
+    },
+    {
+      "from": 3,
+      "to": 10
+    },
+    {
+      "from": 2,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 10
+    }
+  ]
+}

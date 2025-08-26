@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_15__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "ligands to score",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "reference molecules",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/4.2",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "SDF sort and filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/rdock_sort_filter/rdock_sort_filter/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.4.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Max SuCOS score",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/sucos_max_score/sucos_max_score/0.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Collected SuCOS scores",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/4.2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    }
+  ]
+}

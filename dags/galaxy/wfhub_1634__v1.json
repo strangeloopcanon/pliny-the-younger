@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1634__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input Dataset Collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "metaSPAdes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/metaspades/metaspades/3.15.4+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "MEGAHIT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/megahit/megahit/1.2.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Bowtie2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.5.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "megahit contig2fastg",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/megahit_contig2fastg/megahit_contig2fastg/1.1.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Quast",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/quast/quast/5.2.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Bandage Image",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_image/0.8.1+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Bandage Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_info/0.8.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Column join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_column_join/collection_column_join/0.0.3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1445__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Worflow fully interactive",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "Eutrophication_Med_profiles_2022_unrestricted_SNAPSHOT_2023-10-24T16-39-44.zip",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Workflow semi automatic",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "gebco_30sec_8.nc",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Ocean Data View",
+      "tool_id": "interactive_tool_odv",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Interactive DIVAnd jupyterlab",
+      "tool_id": "interactive_tool_divand",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "DIVAnd (create a climatology)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/divand_full_analysis/divand_full_analysis/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "ODV (visualisation) interactive",
+      "tool_id": "interactive_tool_odv",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "ODV (visualisation)",
+      "tool_id": "interactive_tool_odv",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    }
+  ]
+}

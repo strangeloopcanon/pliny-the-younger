@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1416__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Candidate_Neoantigens",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "HUMAN_Uniprot_and_CRAP.fasta",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Input Raw-files",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Human-TAX-ID",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Converting_RAW_to_MGF",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/msconvert/3.0.20287.2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "PepQuery2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/pepquery2/pepquery2/2.0.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "PepQuery_Validated_Peptides",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/query_tabular/query_tabular/3.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Getting-blast-ready",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/tabular_to_fasta/tab2fasta/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "BLAST-Protein",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/ncbi_blast_plus/ncbi_blastp_wrapper/2.14.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Novel_Peptides_from_PepQuery",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/query_tabular/query_tabular/3.3.2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    }
+  ]
+}

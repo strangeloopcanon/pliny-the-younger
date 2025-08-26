@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1570__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "EBI SCXA Data Retrieval",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/retrieve_scxa/retrieve_scxa/v0.0.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Seurat Read10x",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_read10x/seurat_read10x/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_plot/seurat_plot/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Seurat FilterCells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_filter_cells/seurat_filter_cells/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Seurat NormaliseData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_normalise_data/seurat_normalise_data/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Seurat FindVariableGenes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_find_variable_genes/seurat_find_variable_genes/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Seurat ScaleData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_scale_data/seurat_scale_data/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Seurat RunPCA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_run_pca/seurat_run_pca/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Seurat FindNeighbours",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_find_neighbours/seurat_find_neighbours/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Seurat FindClusters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_find_clusters/seurat_find_clusters/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Seurat UMAP",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_run_umap/seurat_run_umap/4.0.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/seurat_plot/seurat_plot/4.0.4+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    }
+  ]
+}

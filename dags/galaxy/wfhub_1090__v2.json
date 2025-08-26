@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1090__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Representative sequences",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Feature table",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Metadata",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Minimum depth",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Maximum depth",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "SEPP fragment insertion reference",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Taxonomic classifier",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "Phylogenetic tree for diversity analysis",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 8,
+      "label": "Taxonomic analysis",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 9,
+      "label": "Rarefaction",
+      "tool_id": null,
+      "type": "subworkflow"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "to": 9
+    },
+    {
+      "from": 3,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 9
+    }
+  ]
+}

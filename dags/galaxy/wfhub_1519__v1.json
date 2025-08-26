@@ -1,0 +1,546 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1519__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Barcodes",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Genes",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Matrix",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Import Anndata",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_import/anndata_import/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Scanpy filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_filter/scanpy_filter/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Scanpy filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_filter/scanpy_filter/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Scanpy filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_filter/scanpy_filter/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Scanpy normalize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_normalize/scanpy_normalize/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Scanpy filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_filter/scanpy_filter/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Scanpy remove confounders",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_remove_confounders/scanpy_remove_confounders/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Scanpy cluster, embed",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_cluster_reduce_dimension/scanpy_cluster_reduce_dimension/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Scanpy cluster, embed",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_cluster_reduce_dimension/scanpy_cluster_reduce_dimension/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Scanpy cluster, embed",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_cluster_reduce_dimension/scanpy_cluster_reduce_dimension/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Inspect clusters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Scanpy Inspect and manipulate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.10.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 51,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 52,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 53,
+      "label": "Scanpy plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.10.2+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 21,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 26,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 29
+    },
+    {
+      "from": 26,
+      "to": 30
+    },
+    {
+      "from": 26,
+      "to": 31
+    },
+    {
+      "from": 30,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 32,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 34,
+      "to": 36
+    },
+    {
+      "from": 34,
+      "to": 37
+    },
+    {
+      "from": 36,
+      "to": 38
+    },
+    {
+      "from": 36,
+      "to": 39
+    },
+    {
+      "from": 36,
+      "to": 40
+    },
+    {
+      "from": 36,
+      "to": 41
+    },
+    {
+      "from": 36,
+      "to": 42
+    },
+    {
+      "from": 36,
+      "to": 43
+    },
+    {
+      "from": 36,
+      "to": 44
+    },
+    {
+      "from": 36,
+      "to": 45
+    },
+    {
+      "from": 36,
+      "to": 46
+    },
+    {
+      "from": 37,
+      "to": 47
+    },
+    {
+      "from": 37,
+      "to": 48
+    },
+    {
+      "from": 38,
+      "to": 49
+    },
+    {
+      "from": 43,
+      "to": 50
+    },
+    {
+      "from": 43,
+      "to": 51
+    },
+    {
+      "from": 45,
+      "to": 52
+    },
+    {
+      "from": 45,
+      "to": 53
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1709__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "DE results",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Volcano genes",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Volcano plot highlighting significant",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/0.0.7",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Volcano plot labelling top 10",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/0.0.7",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Volcano plot labelling genes of interest",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/0.0.7",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1617__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Illumina_reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Nanopore_reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Tiny_set_illumina_read",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Tiny_set_nanopore_reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Flye assembly",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flye/flye/2.6",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "NanoPlot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/nanoplot/nanoplot/1.28.2+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Fasta Statistics",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fasta_stats/fasta-stats/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Bandage Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_info/0.8.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Bandage Image",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_image/0.8.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "pilon",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pilon/pilon/1.20.1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Fasta Statistics",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fasta_stats/fasta-stats/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Prokka",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/crs4/prokka/prokka/1.14.5",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "JBrowse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/jbrowse/jbrowse/1.16.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "JBrowse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/jbrowse/jbrowse/1.16.9+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 4,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 2,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 12,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 10,
+      "to": 16
+    },
+    {
+      "from": 14,
+      "to": 16
+    }
+  ]
+}

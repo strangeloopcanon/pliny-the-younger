@@ -1,0 +1,762 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1688__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "RNA-seq data collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Genome annotation",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Reference genome",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Pfam-A HMM library",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Pfam-A HMM Stockholm file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Active sites dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "CPAT header",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "Flatten collection",
+      "tool_id": "__FLATTEN__",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "fastp",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.23.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Convert GTF to BED12",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/gtftobed12/gtftobed12/357",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Search in textfiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Search in textfiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "gather fastp reports",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "RNA STAR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11a+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Gene BED To Exon/Intron/Codon BED",
+      "tool_id": "gene2exon1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "gffread",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "gffread",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "gather FastQC reports",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Concatenate datasets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Sort",
+      "tool_id": "sort1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Sort",
+      "tool_id": "sort1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Unique lines",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_uniq_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "RNA STAR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.11a+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "StringTie",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/stringtie/stringtie/2.2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Infer Experiment",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_infer_experiment/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Gene Body Coverage (BAM)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_geneBody_coverage/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Junction Saturation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_junction_saturation/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Junction Annotation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_junction_annotation/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Inner Distance",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_inner_distance/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Read Distribution",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_read_distribution/5.0.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "StringTie merge",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/stringtie/stringtie_merge/2.2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "gffread",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "StringTie",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/stringtie/stringtie/2.2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "GffCompare",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/gffcompare/gffcompare/0.12.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Plot a transcript in intron",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pygenometracks/pygenomeTracks/3.8+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "gffread",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/gffread/gffread/2.2.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Plot ADD3",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pygenometracks/pygenomeTracks/3.8+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Plot ADD3 zoomed",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pygenometracks/pygenomeTracks/3.8+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "rnaQUAST",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rnaquast/rna_quast/2.2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Search in textfiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "Filter collection",
+      "tool_id": "__FILTER_FROM_FILE__",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "IsoformSwitchAnalyzeR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/isoformswitchanalyzer/isoformswitchanalyzer/1.20.0+galaxy5",
+      "type": "tool"
+    },
+    {
+      "id": 51,
+      "label": "IsoformSwitchAnalyzeR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/isoformswitchanalyzer/isoformswitchanalyzer/1.20.0+galaxy5",
+      "type": "tool"
+    },
+    {
+      "id": 52,
+      "label": "PfamScan",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/pfamscan/pfamscan/1.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 53,
+      "label": "CPAT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cpat/cpat/3.0.5+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 54,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 55,
+      "label": "Add column",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/add_value/addValue/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 56,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 57,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 58,
+      "label": "IsoformSwitchAnalyzeR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/isoformswitchanalyzer/isoformswitchanalyzer/1.20.0+galaxy5",
+      "type": "tool"
+    },
+    {
+      "id": 59,
+      "label": "IsoformSwitchAnalyzeR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/isoformswitchanalyzer/isoformswitchanalyzer/1.20.0+galaxy5",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 11
+    },
+    {
+      "from": 7,
+      "to": 12
+    },
+    {
+      "from": 8,
+      "to": 13
+    },
+    {
+      "from": 1,
+      "to": 14
+    },
+    {
+      "from": 2,
+      "to": 14
+    },
+    {
+      "from": 8,
+      "to": 14
+    },
+    {
+      "from": 9,
+      "to": 15
+    },
+    {
+      "from": 10,
+      "to": 16
+    },
+    {
+      "from": 2,
+      "to": 16
+    },
+    {
+      "from": 11,
+      "to": 17
+    },
+    {
+      "from": 2,
+      "to": 17
+    },
+    {
+      "from": 12,
+      "to": 18
+    },
+    {
+      "from": 14,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 22
+    },
+    {
+      "from": 21,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 24
+    },
+    {
+      "from": 22,
+      "to": 25
+    },
+    {
+      "from": 23,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 1,
+      "to": 28
+    },
+    {
+      "from": 2,
+      "to": 28
+    },
+    {
+      "from": 8,
+      "to": 28
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 1,
+      "to": 29
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 28,
+      "to": 30
+    },
+    {
+      "from": 9,
+      "to": 30
+    },
+    {
+      "from": 28,
+      "to": 31
+    },
+    {
+      "from": 9,
+      "to": 31
+    },
+    {
+      "from": 28,
+      "to": 32
+    },
+    {
+      "from": 9,
+      "to": 32
+    },
+    {
+      "from": 28,
+      "to": 33
+    },
+    {
+      "from": 9,
+      "to": 33
+    },
+    {
+      "from": 28,
+      "to": 34
+    },
+    {
+      "from": 9,
+      "to": 34
+    },
+    {
+      "from": 28,
+      "to": 35
+    },
+    {
+      "from": 9,
+      "to": 35
+    },
+    {
+      "from": 1,
+      "to": 36
+    },
+    {
+      "from": 29,
+      "to": 36
+    },
+    {
+      "from": 29,
+      "to": 37
+    },
+    {
+      "from": 2,
+      "to": 37
+    },
+    {
+      "from": 28,
+      "to": 38
+    },
+    {
+      "from": 30,
+      "to": 38
+    },
+    {
+      "from": 32,
+      "to": 38
+    },
+    {
+      "from": 31,
+      "to": 38
+    },
+    {
+      "from": 34,
+      "to": 38
+    },
+    {
+      "from": 35,
+      "to": 38
+    },
+    {
+      "from": 33,
+      "to": 38
+    },
+    {
+      "from": 36,
+      "to": 39
+    },
+    {
+      "from": 28,
+      "to": 39
+    },
+    {
+      "from": 1,
+      "to": 40
+    },
+    {
+      "from": 36,
+      "to": 40
+    },
+    {
+      "from": 28,
+      "to": 41
+    },
+    {
+      "from": 36,
+      "to": 41
+    },
+    {
+      "from": 36,
+      "to": 42
+    },
+    {
+      "from": 2,
+      "to": 42
+    },
+    {
+      "from": 28,
+      "to": 43
+    },
+    {
+      "from": 36,
+      "to": 43
+    },
+    {
+      "from": 28,
+      "to": 44
+    },
+    {
+      "from": 36,
+      "to": 44
+    },
+    {
+      "from": 1,
+      "to": 45
+    },
+    {
+      "from": 2,
+      "to": 45
+    },
+    {
+      "from": 37,
+      "to": 45
+    },
+    {
+      "from": 39,
+      "to": 46
+    },
+    {
+      "from": 40,
+      "to": 47
+    },
+    {
+      "from": 46,
+      "to": 48
+    },
+    {
+      "from": 48,
+      "to": 49
+    },
+    {
+      "from": 39,
+      "to": 49
+    },
+    {
+      "from": 1,
+      "to": 50
+    },
+    {
+      "from": 49,
+      "to": 50
+    },
+    {
+      "from": 36,
+      "to": 50
+    },
+    {
+      "from": 42,
+      "to": 50
+    },
+    {
+      "from": 50,
+      "to": 51
+    },
+    {
+      "from": 5,
+      "to": 52
+    },
+    {
+      "from": 51,
+      "to": 52
+    },
+    {
+      "from": 4,
+      "to": 52
+    },
+    {
+      "from": 3,
+      "to": 52
+    },
+    {
+      "from": 16,
+      "to": 53
+    },
+    {
+      "from": 51,
+      "to": 53
+    },
+    {
+      "from": 17,
+      "to": 53
+    },
+    {
+      "from": 2,
+      "to": 53
+    },
+    {
+      "from": 53,
+      "to": 54
+    },
+    {
+      "from": 54,
+      "to": 55
+    },
+    {
+      "from": 55,
+      "to": 56
+    },
+    {
+      "from": 6,
+      "to": 57
+    },
+    {
+      "from": 56,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 52,
+      "to": 58
+    },
+    {
+      "from": 51,
+      "to": 58
+    },
+    {
+      "from": 57,
+      "to": 59
+    },
+    {
+      "from": 52,
+      "to": 59
+    },
+    {
+      "from": 51,
+      "to": 59
+    }
+  ]
+}

@@ -1,0 +1,800 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1432__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "plot first time e.g. index=0",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "CAMS-PM2_5-20211222.netcdf",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "plot forecast time 2 days 12:00 UTC",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "time=5",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "time=6",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "time=3",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "time=2",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "time=7",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "time=1",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 9,
+      "label": "time=4",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 10,
+      "label": "time=0",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 11,
+      "label": "NetCDF xarray Coordinate Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_coords_info/xarray_coords_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "NetCDF xarray Metadata Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.15.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "extract longitude",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "extract latitude",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Extract time from coordinate info",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "NetCDF xarray operations",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_netcdf2netcdf/xarray_netcdf2netcdf/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "NetCDF xarray operations",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_netcdf2netcdf/xarray_netcdf2netcdf/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "NetCDF xarray operations",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_netcdf2netcdf/xarray_netcdf2netcdf/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "PM2.5 CAMS Europe 0 days 00:00 UTC (reference time)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "PM2.5 CAMS forecast 2 days 12:00 UTC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "NetCDF xarray Selection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.15.1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "NetCDF xarray Coordinate Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_coords_info/xarray_coords_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "NetCDF xarray Coordinate Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_coords_info/xarray_coords_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "NetCDF xarray Metadata Info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.15.1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "PM2.5 over Naples (4 days forecast)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_point/ggplot2_point/2.2.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Extract times from coordinates",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Extract time",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": " stripes PM2.5 over Naples (4 days forecast)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/climate/climate_stripes/climate_stripes/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "NetCDF xarray map plotting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_mapplot/xarray_mapplot/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Merge collections",
+      "tool_id": "__MERGE_COLLECTION__",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Merge collections",
+      "tool_id": "__MERGE_COLLECTION__",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "PM2.5 forecast 10:00 - 17:00 UTC > 30 um/m3",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/graphicsmagick_image_montage/graphicsmagick_image_montage/1.3.31+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "PM2.5 forecast 10:00 - 17:00 UTC ",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/graphicsmagick_image_montage/graphicsmagick_image_montage/1.3.31+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 11
+    },
+    {
+      "from": 1,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 11,
+      "to": 15
+    },
+    {
+      "from": 1,
+      "to": 16
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 12,
+      "to": 16
+    },
+    {
+      "from": 1,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 12,
+      "to": 17
+    },
+    {
+      "from": 1,
+      "to": 18
+    },
+    {
+      "from": 15,
+      "to": 18
+    },
+    {
+      "from": 14,
+      "to": 18
+    },
+    {
+      "from": 13,
+      "to": 18
+    },
+    {
+      "from": 12,
+      "to": 18
+    },
+    {
+      "from": 15,
+      "to": 19
+    },
+    {
+      "from": 0,
+      "to": 19
+    },
+    {
+      "from": 1,
+      "to": 19
+    },
+    {
+      "from": 12,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 20
+    },
+    {
+      "from": 2,
+      "to": 20
+    },
+    {
+      "from": 1,
+      "to": 20
+    },
+    {
+      "from": 12,
+      "to": 20
+    },
+    {
+      "from": 16,
+      "to": 21
+    },
+    {
+      "from": 12,
+      "to": 21
+    },
+    {
+      "from": 17,
+      "to": 22
+    },
+    {
+      "from": 18,
+      "to": 23
+    },
+    {
+      "from": 18,
+      "to": 24
+    },
+    {
+      "from": 21,
+      "to": 25
+    },
+    {
+      "from": 21,
+      "to": 26
+    },
+    {
+      "from": 22,
+      "to": 27
+    },
+    {
+      "from": 23,
+      "to": 28
+    },
+    {
+      "from": 25,
+      "to": 29
+    },
+    {
+      "from": 27,
+      "to": 30
+    },
+    {
+      "from": 0,
+      "to": 30
+    },
+    {
+      "from": 18,
+      "to": 30
+    },
+    {
+      "from": 24,
+      "to": 30
+    },
+    {
+      "from": 28,
+      "to": 31
+    },
+    {
+      "from": 6,
+      "to": 31
+    },
+    {
+      "from": 18,
+      "to": 31
+    },
+    {
+      "from": 24,
+      "to": 31
+    },
+    {
+      "from": 28,
+      "to": 32
+    },
+    {
+      "from": 8,
+      "to": 32
+    },
+    {
+      "from": 18,
+      "to": 32
+    },
+    {
+      "from": 24,
+      "to": 32
+    },
+    {
+      "from": 28,
+      "to": 33
+    },
+    {
+      "from": 5,
+      "to": 33
+    },
+    {
+      "from": 18,
+      "to": 33
+    },
+    {
+      "from": 24,
+      "to": 33
+    },
+    {
+      "from": 28,
+      "to": 34
+    },
+    {
+      "from": 9,
+      "to": 34
+    },
+    {
+      "from": 18,
+      "to": 34
+    },
+    {
+      "from": 24,
+      "to": 34
+    },
+    {
+      "from": 28,
+      "to": 35
+    },
+    {
+      "from": 4,
+      "to": 35
+    },
+    {
+      "from": 18,
+      "to": 35
+    },
+    {
+      "from": 24,
+      "to": 35
+    },
+    {
+      "from": 28,
+      "to": 36
+    },
+    {
+      "from": 7,
+      "to": 36
+    },
+    {
+      "from": 18,
+      "to": 36
+    },
+    {
+      "from": 24,
+      "to": 36
+    },
+    {
+      "from": 28,
+      "to": 37
+    },
+    {
+      "from": 3,
+      "to": 37
+    },
+    {
+      "from": 18,
+      "to": 37
+    },
+    {
+      "from": 24,
+      "to": 37
+    },
+    {
+      "from": 28,
+      "to": 38
+    },
+    {
+      "from": 3,
+      "to": 38
+    },
+    {
+      "from": 18,
+      "to": 38
+    },
+    {
+      "from": 24,
+      "to": 38
+    },
+    {
+      "from": 28,
+      "to": 39
+    },
+    {
+      "from": 4,
+      "to": 39
+    },
+    {
+      "from": 18,
+      "to": 39
+    },
+    {
+      "from": 24,
+      "to": 39
+    },
+    {
+      "from": 28,
+      "to": 40
+    },
+    {
+      "from": 10,
+      "to": 40
+    },
+    {
+      "from": 18,
+      "to": 40
+    },
+    {
+      "from": 24,
+      "to": 40
+    },
+    {
+      "from": 28,
+      "to": 41
+    },
+    {
+      "from": 5,
+      "to": 41
+    },
+    {
+      "from": 18,
+      "to": 41
+    },
+    {
+      "from": 24,
+      "to": 41
+    },
+    {
+      "from": 28,
+      "to": 42
+    },
+    {
+      "from": 6,
+      "to": 42
+    },
+    {
+      "from": 18,
+      "to": 42
+    },
+    {
+      "from": 24,
+      "to": 42
+    },
+    {
+      "from": 28,
+      "to": 43
+    },
+    {
+      "from": 10,
+      "to": 43
+    },
+    {
+      "from": 18,
+      "to": 43
+    },
+    {
+      "from": 24,
+      "to": 43
+    },
+    {
+      "from": 28,
+      "to": 44
+    },
+    {
+      "from": 7,
+      "to": 44
+    },
+    {
+      "from": 18,
+      "to": 44
+    },
+    {
+      "from": 24,
+      "to": 44
+    },
+    {
+      "from": 28,
+      "to": 45
+    },
+    {
+      "from": 9,
+      "to": 45
+    },
+    {
+      "from": 18,
+      "to": 45
+    },
+    {
+      "from": 24,
+      "to": 45
+    },
+    {
+      "from": 28,
+      "to": 46
+    },
+    {
+      "from": 8,
+      "to": 46
+    },
+    {
+      "from": 18,
+      "to": 46
+    },
+    {
+      "from": 24,
+      "to": 46
+    },
+    {
+      "from": 30,
+      "to": 47
+    },
+    {
+      "from": 32,
+      "to": 47
+    },
+    {
+      "from": 31,
+      "to": 47
+    },
+    {
+      "from": 33,
+      "to": 47
+    },
+    {
+      "from": 34,
+      "to": 47
+    },
+    {
+      "from": 37,
+      "to": 47
+    },
+    {
+      "from": 35,
+      "to": 47
+    },
+    {
+      "from": 36,
+      "to": 47
+    },
+    {
+      "from": 43,
+      "to": 48
+    },
+    {
+      "from": 46,
+      "to": 48
+    },
+    {
+      "from": 42,
+      "to": 48
+    },
+    {
+      "from": 41,
+      "to": 48
+    },
+    {
+      "from": 45,
+      "to": 48
+    },
+    {
+      "from": 38,
+      "to": 48
+    },
+    {
+      "from": 39,
+      "to": 48
+    },
+    {
+      "from": 44,
+      "to": 48
+    },
+    {
+      "from": 47,
+      "to": 49
+    },
+    {
+      "from": 48,
+      "to": 50
+    }
+  ]
+}

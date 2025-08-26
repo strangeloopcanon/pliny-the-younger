@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_338__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Download and Extract Reads in FASTA/Q",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/sra_tools/fastq_dump/2.11.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Bowtie2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.4.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.73+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "featureCounts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "featureCounts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.7+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.7+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    }
+  ]
+}

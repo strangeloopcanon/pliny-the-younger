@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1618__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "test_y_10.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "train_y_10.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "train_X_10.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "test_X_10.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Create a deep learning model architecture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_config/keras_model_config/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Advanced Cut",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Advanced Cut",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Create deep learning model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_builder/keras_model_builder/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "To categorical",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/sklearn_to_categorical/sklearn_to_categorical/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Deep learning training and evaluation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_train_and_eval/keras_train_and_eval/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 3,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 5,
+      "to": 11
+    }
+  ]
+}

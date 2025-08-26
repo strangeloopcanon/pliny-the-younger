@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_470__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Shovill",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/shovill/shovill/1.1.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "ABRicate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/abricate/abricate/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "staramr",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/staramr/staramr_search/0.8.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "hamronize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_tool/hamronize_tool/1.0.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "hamronize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_tool/hamronize_tool/1.0.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/1.1.4",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "hamronize: summarize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_summarize/hamronize_summarize/1.0.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "hamronize: summarize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_summarize/hamronize_summarize/1.0.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "hamronize: summarize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hamronize_summarize/hamronize_summarize/1.0.3+galaxy2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    }
+  ]
+}

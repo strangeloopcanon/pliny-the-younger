@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_296__v3.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pdb",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "IdealSdf",
+      "tool_id": "biobb_io_ideal_sdf_ext",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "ExtractMolecule",
+      "tool_id": "biobb_structure_utils_extract_molecule_ext",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "BabelConvert",
+      "tool_id": "biobb_chemistry_babel_convert_ext",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FpocketRun",
+      "tool_id": "biobb_vs_fpocket_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "StrCheckAddHydrogens",
+      "tool_id": "biobb_structure_utils_str_check_add_hydrogens_ext",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "BabelConvert",
+      "tool_id": "biobb_chemistry_babel_convert_ext",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "FpocketFilter",
+      "tool_id": "biobb_vs_fpocket_filter_ext",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "FpocketSelect",
+      "tool_id": "biobb_vs_fpocket_select_ext",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Box",
+      "tool_id": "biobb_vs_box_ext",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "AutodockVinaRun",
+      "tool_id": "biobb_vs_autodock_vina_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "ExtractModelPdbqt",
+      "tool_id": "biobb_vs_extract_model_pdbqt_ext",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "BabelConvert",
+      "tool_id": "biobb_chemistry_babel_convert_ext",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "CatPdb",
+      "tool_id": "biobb_structure_utils_cat_pdb_ext",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 5,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 2,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 13
+    }
+  ]
+}

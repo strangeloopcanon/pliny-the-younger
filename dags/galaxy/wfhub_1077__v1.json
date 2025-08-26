@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1077__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Fragment_file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "chromosome_sizes.tabular",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "gene_annotation",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Bam-file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "min_counts",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "min_tsse",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "max_counts",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "max_tsse",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "Keys for annotations of obs/cells or vars/genes",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 9,
+      "label": "Replace_file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 10,
+      "label": "pp.import_data",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "pp.make_fragment_file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "pl.frag_size_distr",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "pl.frag_size_distr_log",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "metrics.tsse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "pp.import_data-sorted_by_barcodes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "pl.tsse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "pp.filter_cells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "pp.add_tile_matrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "pp.select_features",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "pp.scrublet",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "pp.filter_doublets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "tl.spectral",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "tl.umap",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "pp.knn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "tl.leiden",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "pl.umap",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "make_gene_matrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "scanpy_filter_genes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_filter/scanpy_filter/1.9.6+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Normalize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_normalize/scanpy_normalize/1.9.6+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "pp.log1p",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_inspect/scanpy_inspect/1.9.6+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "external.pp.magic",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_normalize/scanpy_normalize/1.9.6+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Copy obsm",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/anndata_ops/anndata_ops/1.9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "umap_plot_with_scanpy",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.9.6+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Inspect observations",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Cut leiden from table",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Replace leiden",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/replace_column_by_key_value_file/replace_column_with_key_value_file/0.2",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "add_cell-types",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Plot cell types",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.9.6+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 0,
+      "to": 10
+    },
+    {
+      "from": 3,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 2,
+      "to": 14
+    },
+    {
+      "from": 1,
+      "to": 15
+    },
+    {
+      "from": 11,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 14,
+      "to": 17
+    },
+    {
+      "from": 6,
+      "to": 17
+    },
+    {
+      "from": 7,
+      "to": 17
+    },
+    {
+      "from": 4,
+      "to": 17
+    },
+    {
+      "from": 5,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 27
+    },
+    {
+      "from": 2,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 25,
+      "to": 32
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 8,
+      "to": 33
+    },
+    {
+      "from": 32,
+      "to": 34
+    },
+    {
+      "from": 34,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 9,
+      "to": 36
+    },
+    {
+      "from": 32,
+      "to": 37
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    }
+  ]
+}

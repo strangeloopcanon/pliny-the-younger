@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1590__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Benzenesulfonyl chloride",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Ethylamine",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Compound conversion",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/openbabel_compound_convert/openbabel_compound_convert/3.1.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Search ChEMBL database",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/chembl/chembl/0.10.1+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Search ChEMBL database",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/chembl/chembl/0.10.1+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Compound conversion",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/openbabel_compound_convert/openbabel_compound_convert/3.1.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Reaction maker",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ctb_im_rxn_maker/ctb_im_rxn_maker/1.1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Visualisation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/openbabel_svg_depiction/openbabel_svg_depiction/3.1.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Drug-likeness",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/qed/ctb_silicos_qed/2021.03.4+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    }
+  ]
+}

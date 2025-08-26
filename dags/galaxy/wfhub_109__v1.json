@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_109__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Variation data to report",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "AF Filter",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "DP Filter",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "DP_ALT Filter",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "gene products translations",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Number of Clusters",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "SnpSift Filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/4.3+t.galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "SnpSift Filter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_filter/4.3+t.galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "SnpSift Extract Fields",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpsift/snpSift_extractFields/4.3+t.galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Replace column",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/replace_column_by_key_value_file/replace_column_with_key_value_file/0.2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.5.2",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Variant Frequency Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snpfreqplot/snpfreqplot/1.0+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 4,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 18,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 21,
+      "to": 24
+    },
+    {
+      "from": 17,
+      "to": 25
+    },
+    {
+      "from": 22,
+      "to": 25
+    },
+    {
+      "from": 16,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 26
+    },
+    {
+      "from": 24,
+      "to": 27
+    },
+    {
+      "from": 25,
+      "to": 28
+    },
+    {
+      "from": 20,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 29
+    },
+    {
+      "from": 27,
+      "to": 30
+    },
+    {
+      "from": 28,
+      "to": 31
+    },
+    {
+      "from": 29,
+      "to": 32
+    },
+    {
+      "from": 30,
+      "to": 33
+    },
+    {
+      "from": 31,
+      "to": 34
+    },
+    {
+      "from": 5,
+      "to": 35
+    },
+    {
+      "from": 32,
+      "to": 35
+    }
+  ]
+}

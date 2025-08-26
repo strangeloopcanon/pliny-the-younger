@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_655__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "wolf_tutorial.zip?download=1",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Illuminapairedend",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_illumina_pairend/obi_illumina_pairend/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Unzip",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/unzip/unzip/0.2",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.73+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FASTQ Groomer",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastq_groomer/fastq_groomer/1.1.5",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "obigrep",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_grep/obi_grep/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Line/Word/Character count",
+      "tool_id": "wc_gnu",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Line/Word/Character count",
+      "tool_id": "wc_gnu",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "NGSfilter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_ngsfilter/obi_ngsfilter/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "obiuniq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_uniq/obi_uniq/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "obiannotate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_annotate/obi_annotate/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "obistat",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_stat/obi_stat/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "obigrep",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_grep/obi_grep/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "obigrep",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_grep/obi_grep/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "obiclean",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_clean/obi_clean/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "NCBI BLAST+ blastn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/ncbi_blast_plus/ncbi_blastn_wrapper/2.10.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Filter sequences by ID",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/peterjc/seq_filter_by_id/seq_filter_by_id/0.2.7",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Filter sequences by ID",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/peterjc/seq_filter_by_id/seq_filter_by_id/0.2.7",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "obitab",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_tab/obi_tab/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "obitab",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/obi_tab/obi_tab/1.2.13",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Join two Datasets",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Join two Datasets",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 14,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 15,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 18,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    }
+  ]
+}

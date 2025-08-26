@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1420__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Quantitation_Database-For-MaxQuant",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Experimental-Design Discovery MaxQuant",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Input Raw-files",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "MaxQuant",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/maxquant/maxquant/1.6.17.0+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Group",
+      "tool_id": "Grouping1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Group",
+      "tool_id": "Grouping1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    }
+  ]
+}

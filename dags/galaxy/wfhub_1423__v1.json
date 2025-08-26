@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1423__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pangeo Jupyter for Big Data geoscience",
+      "tool_id": "interactive_tool_pangeo_notebook",
+      "type": "tool"
+    }
+  ],
+  "edges": []
+}

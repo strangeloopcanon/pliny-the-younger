@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_602__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "HiFi raw reads collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "FastQC HiFi raw",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "SeqKit HiFi raw",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqkit_stats/seqkit_stats/2.10.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Cutadapt",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/5.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "SeqKit HiFi",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "MultiQC HiFi",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 5
+    }
+  ]
+}

@@ -60,9 +60,13 @@ class GalaxyDAGEnv:
 
     def step(self, node_id: int) -> Dict:
         if node_id not in self.nodes:
-            return {"ok": False, "error": f"unknown node {node_id}"}
+            return {"ok": False, "error": f"unknown node {node_id}", "reward": -1}
         if node_id not in self.runnable():
-            return {"ok": False, "error": f"node {node_id} not runnable (dependencies incomplete)"}
+            return {
+                "ok": False,
+                "error": f"node {node_id} not runnable (dependencies incomplete)",
+                "reward": -1,
+            }
         node = self.nodes[node_id]
         label = node.get("label") or f"node_{node_id}"
         nroot = os.path.join(self.run_dir, f"n{node_id}")
@@ -89,7 +93,14 @@ class GalaxyDAGEnv:
         self.created[node_id] = created
         self.done.add(node_id)
         self.history.append(node_id)
-        return {"ok": True, "created": created, "done": len(self.done), "total": len(self.nodes)}
+        reward = 0 if self.complete() else 1
+        return {
+            "ok": True,
+            "created": created,
+            "done": len(self.done),
+            "total": len(self.nodes),
+            "reward": reward,
+        }
 
     def complete(self) -> bool:
         return len(self.done) == len(self.nodes)

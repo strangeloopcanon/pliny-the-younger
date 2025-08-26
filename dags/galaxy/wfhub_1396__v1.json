@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1396__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Human UniProt Microbial Proteins (from MetaNovo) and cRAP ",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Identification Parameters: PAR file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/ident_params/4.0.41+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "RAW files (Dataset Collection)",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "Human SwissProt (reviewed only)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/dbbuilder/dbbuilder/0.3.4",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Contaminants (cRAP)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/dbbuilder/dbbuilder/0.3.4",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Experimental Design Discovery MaxQuant",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "FastaCLI__MetaNovo_Human_SwissProt_cRAP_with_decoys_on_data_1_(MetaNovo_Human_SwissProt_cRAP_concatenated_target_decoy).fasta",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/fasta_cli/4.0.41+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "msconvert",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/msconvert/3.0.20287.2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Human SwissProt+cRAP",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/fasta_merge_files_and_filter_unique_sequences/fasta_merge_files_and_filter_unique_sequences/1.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "MaxQuant",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/maxquant/maxquant/2.0.3.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Search GUI",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/search_gui/4.0.41+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "FASTA-to-Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_to_tabular/fasta2tab/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Select microbial peptides (MQ)",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Peptide Shaker",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/peptide_shaker/2.0.33+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Filter Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/filter_tabular/filter_tabular/3.3.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "MQ Peptide Sequences",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Select microbial peptides (SGPS)",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Select microbial PSMs",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Filter confident microbial peptides",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Filter confident microbial PSMs",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "MQ Distinct Peptides",
+      "tool_id": "Grouping1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Query Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/query_tabular/query_tabular/3.3.0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "SGPS Distinct Peptides",
+      "tool_id": "Grouping1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "SGPS-MQ Peptides",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Distinct Peptides",
+      "tool_id": "Grouping1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 0,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 12,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 18
+    },
+    {
+      "from": 16,
+      "to": 19
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 18,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 22
+    },
+    {
+      "from": 14,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 21,
+      "to": 25
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    }
+  ]
+}

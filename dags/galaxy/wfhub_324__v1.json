@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_324__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Sequence graph - Optional",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "HiC Forward reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Scaffolded Assembly",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "HiC reverse reads",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Estimated genome size - Parameter File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Is genome large (> 100 Mbp)?",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_find_and_replace/1.1.3",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "BWA-MEM2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bwa_mem2/bwa_mem2/2.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "BWA-MEM2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bwa_mem2/bwa_mem2/2.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Filter and merge",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bellerophon/bellerophon/1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "bedtools BAM to BED",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bedtools/bedtools_bamtobed/2.30.0+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "PretextMap",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pretext_map/pretext_map/0.1.8+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Sort",
+      "tool_id": "sort1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Pretext Snapshot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pretext_snapshot/pretext_snapshot/0.0.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "SALSA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/salsa/salsa/2.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/5.2.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "BWA-MEM2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bwa_mem2/bwa_mem2/2.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "BWA-MEM2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bwa_mem2/bwa_mem2/2.2.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Quast",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/quast/quast/5.0.2+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Filter and merge",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bellerophon/bellerophon/1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "PretextMap",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pretext_map/pretext_map/0.1.8+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Pretext Snapshot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pretext_snapshot/pretext_snapshot/0.0.3+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 6,
+      "to": 15
+    },
+    {
+      "from": 0,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 1,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 3,
+      "to": 18
+    },
+    {
+      "from": 15,
+      "to": 18
+    },
+    {
+      "from": 9,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 19
+    },
+    {
+      "from": 5,
+      "to": 19
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    }
+  ]
+}

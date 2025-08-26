@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1356__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "SC-Atlas experiment accession",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "Observation of interest-1",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "Observation of interest-2",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "EBI SCXA Data Retrieval",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/retrieve_scxa/retrieve_scxa/v0.0.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Mito genes check",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Transpose",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_transpose/datamash_transpose/1.8+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.3",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Transpose",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_transpose/datamash_transpose/1.8+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Create AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_read_10x/scanpy_read_10x/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "AnnData Operations",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/anndata_ops/anndata_ops/1.8.1+galaxy92",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Raw AnnData Object",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_filter_cells/scanpy_filter_cells/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Plot Obs-1 Violin",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Scanpy FilterCells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_filter_cells/scanpy_filter_cells/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Plot Obs-2 Violin",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Violin plot - Obs 1 - After filter by genes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Scanpy FilterCells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_filter_cells/scanpy_filter_cells/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Violin plot - Obs 1 - After filtering by counts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Scanpy FilterCells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_filter_cells/scanpy_filter_cells/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Scanpy FilterGenes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_filter_genes/scanpy_filter_genes/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Scanpy NormaliseData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_normalise_data/scanpy_normalise_data/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Scanpy FindVariableGenes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_find_variable_genes/scanpy_find_variable_genes/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Scanpy ScaleData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_scale_data/scanpy_scale_data/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Scanpy RunPCA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_run_pca/scanpy_run_pca/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/scanpy_plot/scanpy_plot/1.7.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Scanpy ComputeGraph",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_compute_graph/scanpy_compute_graph/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Scanpy RunTSNE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_run_tsne/scanpy_run_tsne/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Scanpy RunUMAP",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_run_umap/scanpy_run_umap/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Scanpy FindCluster",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_find_cluster/scanpy_find_cluster/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "Scanpy FindMarkers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_find_markers/scanpy_find_markers/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Scanpy FindMarkers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_find_markers/scanpy_find_markers/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Plot PCA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "Plot UMAP",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Plot tSNE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Scanpy PlotEmbed",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Plot tSNE with Obs-4",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Plot UMAP with Obs-4",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Plot PCA with Obs-2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "Plot UMAP with Obs-2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "Plot tSNE with Obs-2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ebi-gxa/scanpy_plot_embed/scanpy_plot_embed/1.8.1+galaxy9",
+      "type": "tool"
+    },
+    {
+      "id": 51,
+      "label": "Marker genes by cluster",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 52,
+      "label": "Marker genes by Obs-1",
+      "tool_id": "join1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 10,
+      "to": 16
+    },
+    {
+      "from": 10,
+      "to": 17
+    },
+    {
+      "from": 1,
+      "to": 17
+    },
+    {
+      "from": 10,
+      "to": 18
+    },
+    {
+      "from": 10,
+      "to": 19
+    },
+    {
+      "from": 2,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 18,
+      "to": 21
+    },
+    {
+      "from": 1,
+      "to": 21
+    },
+    {
+      "from": 18,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 24
+    },
+    {
+      "from": 1,
+      "to": 24
+    },
+    {
+      "from": 22,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 27
+    },
+    {
+      "from": 1,
+      "to": 27
+    },
+    {
+      "from": 25,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 28,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    },
+    {
+      "from": 31,
+      "to": 32
+    },
+    {
+      "from": 32,
+      "to": 33
+    },
+    {
+      "from": 33,
+      "to": 34
+    },
+    {
+      "from": 33,
+      "to": 35
+    },
+    {
+      "from": 35,
+      "to": 36
+    },
+    {
+      "from": 36,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 1,
+      "to": 40
+    },
+    {
+      "from": 38,
+      "to": 40
+    },
+    {
+      "from": 39,
+      "to": 41
+    },
+    {
+      "from": 39,
+      "to": 42
+    },
+    {
+      "from": 39,
+      "to": 43
+    },
+    {
+      "from": 39,
+      "to": 44
+    },
+    {
+      "from": 1,
+      "to": 45
+    },
+    {
+      "from": 39,
+      "to": 45
+    },
+    {
+      "from": 1,
+      "to": 46
+    },
+    {
+      "from": 39,
+      "to": 46
+    },
+    {
+      "from": 1,
+      "to": 47
+    },
+    {
+      "from": 39,
+      "to": 47
+    },
+    {
+      "from": 2,
+      "to": 48
+    },
+    {
+      "from": 39,
+      "to": 48
+    },
+    {
+      "from": 2,
+      "to": 49
+    },
+    {
+      "from": 39,
+      "to": 49
+    },
+    {
+      "from": 2,
+      "to": 50
+    },
+    {
+      "from": 39,
+      "to": 50
+    },
+    {
+      "from": 39,
+      "to": 51
+    },
+    {
+      "from": 44,
+      "to": 51
+    },
+    {
+      "from": 40,
+      "to": 52
+    },
+    {
+      "from": 44,
+      "to": 52
+    }
+  ]
+}

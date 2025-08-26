@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_892__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Metadata",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Demultiplexed sequences",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Truncation length",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "Trimming length",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Denoising the datasets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/q2d2/qiime2__dada2__denoise_single/qiime2__dada2__denoise_single/2024.10.0+q2galaxy.2024.10.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Tabulate DADA2 denoised representative sequences",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/q2d2/qiime2__feature_table__tabulate_seqs/qiime2__feature_table__tabulate_seqs/2024.10.0+q2galaxy.2024.10.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Tabulate DADA2 statistical metadata ",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/q2d2/qiime2__metadata__tabulate/qiime2__metadata__tabulate/2024.10.0+q2galaxy.2024.10.0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Summing up the dada2 output table",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/q2d2/qiime2__feature_table__summarize/qiime2__feature_table__summarize/2024.10.0+q2galaxy.2024.10.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 7
+    }
+  ]
+}

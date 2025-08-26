@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1768__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Fragments GenBank",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "DB Table Name",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "DB Column Contains Sequence For gb Files",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "DB Column Contains Annotation For gb Files",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "DB IDs Column Name",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "DB URI",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "Enable save to DB",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "Evaluate Manufacturability",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/evaluate_manufacturability/evaluate_manufacturability/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Save Sequence Data In DB",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/seq_to_db/seq_to_db/0.2.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    }
+  ]
+}

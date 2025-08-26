@@ -1,0 +1,430 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_659__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "W1_val_labels.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "W1_te_labels.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "W1_te_features.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "W1_oversample_tr_labels.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "W1_oversample_tr_features.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "labels.tsv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Create a deep learning model architecture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_config/keras_model_config/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Create a deep learning model architecture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_config/keras_model_config/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Create a deep learning model architecture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_config/keras_model_config/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Create a deep learning model architecture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_config/keras_model_config/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "To categorical",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/sklearn_to_categorical/sklearn_to_categorical/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Create deep learning model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_builder/keras_model_builder/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Create deep learning model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_builder/keras_model_builder/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Create deep learning model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_builder/keras_model_builder/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Create deep learning model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_model_builder/keras_model_builder/0.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Deep learning training and evaluation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_train_and_eval/keras_train_and_eval/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Deep learning training and evaluation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_train_and_eval/keras_train_and_eval/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Deep learning training and evaluation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_train_and_eval/keras_train_and_eval/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Deep learning training and evaluation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/keras_train_and_eval/keras_train_and_eval/1.0.8.3",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Evaluate a Fitted Model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/sklearn_fitted_model_eval/sklearn_fitted_model_eval/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Model Prediction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/model_prediction/model_prediction/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Table Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/table_compute/table_compute/1.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Table Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/table_compute/table_compute/1.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Table Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/table_compute/table_compute/1.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Machine Learning Visualization Extension",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/ml_visualization_ex/ml_visualization_ex/1.0.8.4",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 11
+    },
+    {
+      "from": 5,
+      "to": 12
+    },
+    {
+      "from": 1,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 13
+    },
+    {
+      "from": 7,
+      "to": 14
+    },
+    {
+      "from": 8,
+      "to": 15
+    },
+    {
+      "from": 9,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 17
+    },
+    {
+      "from": 4,
+      "to": 17
+    },
+    {
+      "from": 3,
+      "to": 17
+    },
+    {
+      "from": 14,
+      "to": 18
+    },
+    {
+      "from": 4,
+      "to": 18
+    },
+    {
+      "from": 3,
+      "to": 18
+    },
+    {
+      "from": 15,
+      "to": 19
+    },
+    {
+      "from": 4,
+      "to": 19
+    },
+    {
+      "from": 3,
+      "to": 19
+    },
+    {
+      "from": 16,
+      "to": 20
+    },
+    {
+      "from": 4,
+      "to": 20
+    },
+    {
+      "from": 3,
+      "to": 20
+    },
+    {
+      "from": 17,
+      "to": 21
+    },
+    {
+      "from": 2,
+      "to": 21
+    },
+    {
+      "from": 1,
+      "to": 21
+    },
+    {
+      "from": 17,
+      "to": 22
+    },
+    {
+      "from": 2,
+      "to": 22
+    },
+    {
+      "from": 18,
+      "to": 23
+    },
+    {
+      "from": 2,
+      "to": 23
+    },
+    {
+      "from": 19,
+      "to": 24
+    },
+    {
+      "from": 2,
+      "to": 24
+    },
+    {
+      "from": 19,
+      "to": 25
+    },
+    {
+      "from": 19,
+      "to": 26
+    },
+    {
+      "from": 2,
+      "to": 26
+    },
+    {
+      "from": 20,
+      "to": 27
+    },
+    {
+      "from": 2,
+      "to": 27
+    },
+    {
+      "from": 22,
+      "to": 28
+    },
+    {
+      "from": 23,
+      "to": 29
+    },
+    {
+      "from": 12,
+      "to": 30
+    },
+    {
+      "from": 26,
+      "to": 30
+    },
+    {
+      "from": 27,
+      "to": 31
+    },
+    {
+      "from": 28,
+      "to": 32
+    },
+    {
+      "from": 29,
+      "to": 33
+    },
+    {
+      "from": 31,
+      "to": 34
+    },
+    {
+      "from": 32,
+      "to": 35
+    },
+    {
+      "from": 1,
+      "to": 35
+    },
+    {
+      "from": 33,
+      "to": 36
+    },
+    {
+      "from": 1,
+      "to": 36
+    },
+    {
+      "from": 34,
+      "to": 37
+    },
+    {
+      "from": 1,
+      "to": 37
+    }
+  ]
+}

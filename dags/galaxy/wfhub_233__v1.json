@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_233__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "\"Input Dataset Collection\"",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.72+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Trimmomatic",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.36.6",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Concatenate multiple datasets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/artbio/concatenate_multiple_datasets/cat_multi_datasets/1.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.72+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "FilterSamReads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_FilterSamReads/2.18.2.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Samtools fastx",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_fastx/samtools_fastx/1.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "VSearch search",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/vsearch/vsearch_search/2.8.3.1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "VSearch dereplication",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/vsearch/vsearch_dereplication/1.9.7.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "VSearch chimera detection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/vsearch/vsearch_chimera_detection/1.9.7.0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "VSearch clustering",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/vsearch/vsearch_clustering/1.9.7.0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "VSearch search",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/vsearch/vsearch_search/2.8.3.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Add column",
+      "tool_id": "addValue",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "OTUTable",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_uc2otutable/uclust2otutable/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Convert BIOM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_convert/biom_convert/2.1.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "BIOM metadata",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/biom_add_metadata/biom_add_metadata/2.1.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Phyloseq DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_deseq2/phyloseq_DESeq2/1.22.3",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Phyloseq Richness",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_richness/phyloseq_richness/1.22.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Phyloseq Abundance plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_abundance_factor/phyloseq_abundance/1.22.3.3",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Phyloseq Abundance Taxonomy",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_abundance_taxonomy/phyloseq_taxonomy/1.22.3.3",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Phyloseq Network Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_phyloseq_net/phyloseq_net/1.24.2",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Symmetric Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/qfabrepo/metadegalaxy_symmetric_plot/symmetricPlot/1.0.1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 8,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 8,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 20,
+      "to": 24
+    },
+    {
+      "from": 20,
+      "to": 25
+    }
+  ]
+}

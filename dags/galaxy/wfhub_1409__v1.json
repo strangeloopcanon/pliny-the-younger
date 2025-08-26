@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1409__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "ENA Upload tool",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ena_upload/ena_upload/0.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "ENA Upload tool",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ena_upload/ena_upload/0.3.2",
+      "type": "tool"
+    }
+  ],
+  "edges": []
+}

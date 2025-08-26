@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1526__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "BioImage.IO Model",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Image for Prediction",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Process image with BioImage.IO model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/bioimage_inference/bioimage_inference/2.4.1+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Split image along axes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/split_image/ip_split_image/2.2.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Extract dataset",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Extract dataset",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Process images using arithmetic expressions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/image_math/image_math/1.26.4+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Threshold image",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/2d_auto_threshold/ip_threshold/0.18.1+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Convert binary image to label map",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/binary2labelimage/ip_binary_to_labelimage/0.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Overlay images",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/imgteam/overlay_images/ip_overlay_images/0.0.4+galaxy4",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 9
+    }
+  ]
+}

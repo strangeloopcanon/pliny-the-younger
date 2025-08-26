@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_2__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "List of Illumina accessions",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "List of ONT accessions",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Illumina data",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/sra_tools/fasterq_dump/2.10.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "ONT data",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/sra_tools/fasterq_dump/2.10.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "fastp: Trimmed Illumina Reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.19.5+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "NanoPlot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/nanoplot/nanoplot/1.25.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.72+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.17+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.7",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.17.1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.7",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Filter SAM or BAM, output SAM or BAM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/samtool_filter2/samtool_filter2/1.8+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Filter SAM or BAM, output SAM or BAM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/samtool_filter2/samtool_filter2/1.8+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "MergeSamFiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeSamFiles/2.18.2.1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "MergeSamFiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/picard/picard_MergeSamFiles/2.18.2.1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "ONT filtered reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_fastx/samtools_fastx/1.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Illumina filtered reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_fastx/samtools_fastx/1.9+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 7,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    }
+  ]
+}

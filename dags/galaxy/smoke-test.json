@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "source_path": "smoke-test",
+    "format": "test"
+  },
+  "nodes": [
+    {"id": 1, "label": "first", "tool_id": "tool_first", "type": "tool"},
+    {"id": 2, "label": "second", "tool_id": "tool_second", "type": "tool"}
+  ],
+  "edges": [
+    {"from": 1, "to": 2}
+  ]
+}

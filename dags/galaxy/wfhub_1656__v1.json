@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1656__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input genomes as collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Replace Text",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "RepeatMasker",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/repeat_masker/repeatmasker_wrapper/4.1.2-p1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Funannotate predict annotation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/funannotate_predict/funannotate_predict/1.8.9+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Extract ORF",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/glimmer_gbk_to_orf/glimmer_gbk_to_orf/3.02",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regex1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/4.2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Proteinortho",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/proteinortho/proteinortho/6.0.14+galaxy2.9.1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/4.1.4",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Proteinortho grab proteins",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/proteinortho_grab_proteins/proteinortho_grab_proteins/6.0.14+galaxy2.9.1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regex1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "ClustalW",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/clustalw/clustalw/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "ClipKIT. Alignment trimming software for phylogenetics.",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/padge/clipkit/clipkit/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "PhyKit - Alignment-based functions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/padge/phykit/phykit_alignment_based/0.1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    }
+  ]
+}

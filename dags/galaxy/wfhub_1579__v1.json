@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1579__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "IPynb notebook",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "train_rows",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "test_rows",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "test_rows_labels",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "GPU enabled Interactive Jupyter Notebook for Machine Learning",
+      "tool_id": "interactive_tool_ml_jupyter_notebook",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

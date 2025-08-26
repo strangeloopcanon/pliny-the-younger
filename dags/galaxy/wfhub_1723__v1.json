@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1723__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "HP3_S9_L001_R1_001.fastq.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "HP3_S9_L001_R2_001.fastq.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "fastp",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "fastp",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FASTQ to FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastq_to_fasta/cshl_fastq_to_fasta/1.0.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "FASTQ to FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastq_to_fasta/cshl_fastq_to_fasta/1.0.2+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "NCBI BLAST+ blastn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/ncbi_blast_plus/ncbi_blastn_wrapper/2.16.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "NCBI BLAST+ blastn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/ncbi_blast_plus/ncbi_blastn_wrapper/2.16.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Count",
+      "tool_id": "Count1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Count",
+      "tool_id": "Count1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    }
+  ]
+}

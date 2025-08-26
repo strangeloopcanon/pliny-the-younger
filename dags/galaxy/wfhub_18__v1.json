@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_18__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Receptor",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Active site",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Candidate ligands",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "Reference moelcules",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "XChem Docking",
+      "tool_id": "a70961d36bd03ade",
+      "type": "subworkflow"
+    },
+    {
+      "id": 5,
+      "label": "XChem TransFS Scoring",
+      "tool_id": "a1b8269b09176b2f",
+      "type": "subworkflow"
+    },
+    {
+      "id": 6,
+      "label": "XChem SuCOS Scoring",
+      "tool_id": "e660077a31d6ae70",
+      "type": "subworkflow"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    }
+  ]
+}

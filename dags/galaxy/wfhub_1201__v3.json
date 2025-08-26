@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1201__v3.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Counts from changed condition",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Counts from reference condition",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "Count files have header",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "Gene Annotaton",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Adjusted p-value threshold",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "DE table header",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_text_file_with_recurring_lines/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "log2 fold change threshold",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "Pick parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pick_value/pick_value/0.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Pick parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/pick_value/pick_value/0.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Differential Analysis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Annotate DESeq2/DEXSeq output tables",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deg_annotate/deg_annotate/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Annotate DESeq2 table",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Filter with p-adj threshold",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Generate Valcanot plot of DE genes",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/0.0.7",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Filter with log2 FC threshold",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Join two Datasets",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Generate Heatmap of counts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_heatmap2/ggplot2_heatmap2/3.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Generate Heatmap of Z-scores",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_heatmap2/ggplot2_heatmap2/3.2.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "to": 10
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 0,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 7,
+      "to": 11
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 8,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 11,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 18
+    },
+    {
+      "from": 9,
+      "to": 18
+    },
+    {
+      "from": 7,
+      "to": 18
+    },
+    {
+      "from": 16,
+      "to": 19
+    },
+    {
+      "from": 12,
+      "to": 20
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 10,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 24
+    }
+  ]
+}

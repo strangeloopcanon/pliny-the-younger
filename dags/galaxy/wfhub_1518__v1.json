@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1518__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Exons",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Diamond makedb",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "ORFipy BED",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "Diamond: Find hits in ORFs",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond/2.0.15+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Column Regex Find And Replace",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1/1.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Alignments",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/diamond/bg_diamond_view/2.0.15+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Alignments + BED",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Intersect",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/intersect/gops_intersect_1/1.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Overlapping ORFs",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/1.6",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_on_column/tp_split_on_column/0.4",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Report",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Tabular-to-FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/tabular_to_fasta/tab2fasta/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "MAFFT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.489+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Filter: Plus strand matches",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Filter: Minus strand matches",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Join neighbors",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rapidnj/rapidnj/2.3.2",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Join two Datasets",
+      "tool_id": "join1",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Mapping report",
+      "tool_id": "Cut1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 20,
+      "to": 23
+    },
+    {
+      "from": 21,
+      "to": 24
+    },
+    {
+      "from": 22,
+      "to": 25
+    },
+    {
+      "from": 24,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 14,
+      "to": 30
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_321__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pacbio Reads Collection - Trimmed",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Hifiasm Primary assembly",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Hifiasm Alternate assembly",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Genomescope model parameters",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.24+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/1.6",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.24+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/1.6",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.24+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.24+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.5+galaxy4",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 4,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 7,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 1,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 2,
+      "to": 16
+    },
+    {
+      "from": 0,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 12,
+      "to": 19
+    },
+    {
+      "from": 11,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 16,
+      "to": 22
+    }
+  ]
+}

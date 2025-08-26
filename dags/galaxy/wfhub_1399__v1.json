@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1399__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Input dataset collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "PeakPickerHiRes",
+      "tool_id": "PeakPickerHiRes",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "FileConverter",
+      "tool_id": "FileConverter",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Search GUI",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/search_gui/2.9.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Peptide Shaker",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/peptide_shaker/1.11.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Select",
+      "tool_id": "Grep1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    }
+  ]
+}

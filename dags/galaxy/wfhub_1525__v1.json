@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1525__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Genome assembly",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "RNASeq reads forward",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "RNASeq reads reverse",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Protein evidence sequences",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "NCBI submission template",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Alternate annotation gbk",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Alternate annotation gff3",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "RNA STAR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rgrnastar/rna_star/2.7.10b+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Funannotate predict annotation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/funannotate_predict/funannotate_predict/1.8.15+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "eggNOG Mapper",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/eggnog_mapper/eggnog_mapper/2.1.8+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "InterProScan",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/interproscan/interproscan/5.59-91.0+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Funannotate functional",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/funannotate_annotate/funannotate_annotate/1.8.15+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "JBrowse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/jbrowse/jbrowse/1.16.11+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Funannotate compare",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/funannotate_compare/funannotate_compare/1.8.15+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "AEGeAn ParsEval",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/aegean_parseval/aegean_parseval/0.16.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/5.4.6+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 4,
+      "to": 11
+    },
+    {
+      "from": 0,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 7,
+      "to": 12
+    },
+    {
+      "from": 5,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 6,
+      "to": 14
+    },
+    {
+      "from": 11,
+      "to": 14
+    },
+    {
+      "from": 11,
+      "to": 15
+    }
+  ]
+}

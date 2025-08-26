@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1677__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Edge File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Input dataset collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "Input dataset collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Fit a BUM model",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/heinz/heinz_bum/1.0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Calculate a Heinz score",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/heinz/heinz_scoring/1.0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Identify optimal scoring subnetwork",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/heinz/heinz/1.0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Visualize",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/heinz/heinz_visualization/0.1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 0,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1353__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Text ID",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "Text",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "analyse-short-astro-text",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/astroteam/analyse_short_astro_text_astro_tool/analyse_short_astro_text_astro_tool/0.0.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "astropy fits2csv",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/astroteam/astropy_fits2csv/astropy_fits2csv/0.1.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.5.2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Select last",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_tail_tool/9.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Extract Source Name",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/9.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Extract RA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/9.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Extract Dec",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cut_tool/9.3+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "DESI Legacy Survey",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/astroteam/desi_legacy_survey_astro_tool/desi_legacy_survey_astro_tool/0.0.1+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "PhotoZ_Euclid (PR 157)",
+      "tool_id": "photoz_euclid_astro_tool_pr157",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 9,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    }
+  ]
+}

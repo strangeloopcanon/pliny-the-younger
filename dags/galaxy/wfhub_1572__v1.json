@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1572__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Heterologous pathways",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "Chassis where to produce target from",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Cell compartment ID",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "Biomass reaction ID",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Flux balance analysis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/rpfba/rpfba/5.12.1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Thermo",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/rpthermo/rpthermo/5.12.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Score Pathway",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/rpscore/rpscore/5.12.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Rank Pathways",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/tduigou/rpranker/rpranker/5.12.1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ]
+}

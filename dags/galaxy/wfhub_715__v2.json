@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_715__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "BAM files with CB and UB",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "filtered matrices in bundle",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "gtf file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "extract barcodes from bundle",
+      "tool_id": "__APPLY_RULES__",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Velocyto_on10X_filtered_barcodes",
+      "tool_id": null,
+      "type": "subworkflow"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    }
+  ]
+}

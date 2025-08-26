@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1708__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "p53_mock_1.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "p53_mock_2.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "p53_mock_3.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "p53_mock_4.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "p53_IR_1.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "p53_IR_2.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "p53_IR_3.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "p53_IR_4.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 8,
+      "label": "null_mock_1.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 9,
+      "label": "null_mock_2.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 10,
+      "label": "null_IR_1.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 11,
+      "label": "null_IR_2.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 12,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 13,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 14,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 15,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 16,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 17,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 18,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 19,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 20,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 21,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 22,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 23,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 24,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 25,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 26,
+      "label": "Annotation file",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 27,
+      "label": "header",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 28,
+      "label": "GSE71176_sample_metadata.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 29,
+      "label": "GSE71176_variable_metadata.txt",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 30,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 31,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 32,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 33,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 34,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 35,
+      "label": "Input dataset",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 36,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "DESeq2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Gene length and GC content",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/length_and_gc_content/length_and_gc_content/0.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "Filter",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Table Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/table_compute/table_compute/1.2.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Table Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/table_compute/table_compute/1.2.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "Volcano Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/3.3.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Annotate DESeq2/DEXSeq output tables",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deg_annotate/deg_annotate/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Join",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_easyjoin_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 51,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 52,
+      "label": "Compute",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 53,
+      "label": "goseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/goseq/goseq/1.50.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 54,
+      "label": "goseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/goseq/goseq/1.50.0+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 55,
+      "label": "Volcano Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/volcanoplot/volcanoplot/3.3.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 56,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 57,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 58,
+      "label": "Select first",
+      "tool_id": "Show beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 59,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 60,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 61,
+      "label": "heatmap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_heatmap2/ggplot2_heatmap2/3.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 62,
+      "label": "heatmap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_heatmap2/ggplot2_heatmap2/3.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 63,
+      "label": "heatmap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ggplot2_heatmap2/ggplot2_heatmap2/3.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 64,
+      "label": "Multivariate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ethevenot/multivariate/Multivariate/2.3.10",
+      "type": "tool"
+    },
+    {
+      "id": 65,
+      "label": "Multivariate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ethevenot/multivariate/Multivariate/2.3.10",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 18,
+      "to": 36
+    },
+    {
+      "from": 19,
+      "to": 36
+    },
+    {
+      "from": 20,
+      "to": 36
+    },
+    {
+      "from": 21,
+      "to": 36
+    },
+    {
+      "from": 24,
+      "to": 36
+    },
+    {
+      "from": 25,
+      "to": 36
+    },
+    {
+      "from": 14,
+      "to": 36
+    },
+    {
+      "from": 15,
+      "to": 36
+    },
+    {
+      "from": 16,
+      "to": 36
+    },
+    {
+      "from": 17,
+      "to": 36
+    },
+    {
+      "from": 22,
+      "to": 36
+    },
+    {
+      "from": 23,
+      "to": 36
+    },
+    {
+      "from": 22,
+      "to": 37
+    },
+    {
+      "from": 23,
+      "to": 37
+    },
+    {
+      "from": 24,
+      "to": 37
+    },
+    {
+      "from": 25,
+      "to": 37
+    },
+    {
+      "from": 14,
+      "to": 37
+    },
+    {
+      "from": 15,
+      "to": 37
+    },
+    {
+      "from": 16,
+      "to": 37
+    },
+    {
+      "from": 17,
+      "to": 37
+    },
+    {
+      "from": 18,
+      "to": 37
+    },
+    {
+      "from": 19,
+      "to": 37
+    },
+    {
+      "from": 20,
+      "to": 37
+    },
+    {
+      "from": 21,
+      "to": 37
+    },
+    {
+      "from": 26,
+      "to": 38
+    },
+    {
+      "from": 36,
+      "to": 39
+    },
+    {
+      "from": 36,
+      "to": 40
+    },
+    {
+      "from": 36,
+      "to": 41
+    },
+    {
+      "from": 37,
+      "to": 42
+    },
+    {
+      "from": 36,
+      "to": 43
+    },
+    {
+      "from": 38,
+      "to": 43
+    },
+    {
+      "from": 39,
+      "to": 44
+    },
+    {
+      "from": 36,
+      "to": 45
+    },
+    {
+      "from": 40,
+      "to": 45
+    },
+    {
+      "from": 43,
+      "to": 46
+    },
+    {
+      "from": 26,
+      "to": 47
+    },
+    {
+      "from": 44,
+      "to": 47
+    },
+    {
+      "from": 45,
+      "to": 48
+    },
+    {
+      "from": 41,
+      "to": 48
+    },
+    {
+      "from": 46,
+      "to": 49
+    },
+    {
+      "from": 46,
+      "to": 50
+    },
+    {
+      "from": 27,
+      "to": 51
+    },
+    {
+      "from": 47,
+      "to": 51
+    },
+    {
+      "from": 48,
+      "to": 52
+    },
+    {
+      "from": 49,
+      "to": 53
+    },
+    {
+      "from": 50,
+      "to": 53
+    },
+    {
+      "from": 49,
+      "to": 54
+    },
+    {
+      "from": 50,
+      "to": 54
+    },
+    {
+      "from": 51,
+      "to": 55
+    },
+    {
+      "from": 51,
+      "to": 56
+    },
+    {
+      "from": 52,
+      "to": 57
+    },
+    {
+      "from": 57,
+      "to": 58
+    },
+    {
+      "from": 58,
+      "to": 59
+    },
+    {
+      "from": 59,
+      "to": 60
+    },
+    {
+      "from": 59,
+      "to": 61
+    },
+    {
+      "from": 59,
+      "to": 62
+    },
+    {
+      "from": 59,
+      "to": 63
+    },
+    {
+      "from": 59,
+      "to": 64
+    },
+    {
+      "from": 35,
+      "to": 64
+    },
+    {
+      "from": 60,
+      "to": 64
+    },
+    {
+      "from": 59,
+      "to": 65
+    },
+    {
+      "from": 35,
+      "to": 65
+    },
+    {
+      "from": 60,
+      "to": 65
+    }
+  ]
+}

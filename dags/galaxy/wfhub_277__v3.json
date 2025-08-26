@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_277__v3.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pdb",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "FixSideChain",
+      "tool_id": "biobb_model_fix_side_chain_ext",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Pdb2gmx",
+      "tool_id": "biobb_gromacs_pdb2gmx_ext",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Editconf",
+      "tool_id": "biobb_gromacs_editconf_ext",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Solvate",
+      "tool_id": "biobb_gromacs_solvate_ext",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Grompp Ion",
+      "tool_id": "biobb_gromacs_grompp_ext",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Genion",
+      "tool_id": "biobb_gromacs_genion_ext",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Grompp Min",
+      "tool_id": "biobb_gromacs_grompp_ext",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Mdrun Min",
+      "tool_id": "biobb_gromacs_mdrun_ext",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Grompp NVT",
+      "tool_id": "biobb_gromacs_grompp_ext",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "GmxEnergy Min",
+      "tool_id": "biobb_analysis_gmx_energy_ext",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Mdrun NVT",
+      "tool_id": "biobb_gromacs_mdrun_ext",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Grompp NPT",
+      "tool_id": "biobb_gromacs_grompp_ext",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "GmxEnergy NVT",
+      "tool_id": "biobb_analysis_gmx_energy_ext",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Mdrun NPT",
+      "tool_id": "biobb_gromacs_mdrun_ext",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Free Grompp",
+      "tool_id": "biobb_gromacs_grompp_ext",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "GmxEnergy NPT",
+      "tool_id": "biobb_analysis_gmx_energy_ext",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Free Mdrun",
+      "tool_id": "biobb_gromacs_mdrun_ext",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "GmxRms Exp",
+      "tool_id": "biobb_analysis_gmx_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "GmxRms",
+      "tool_id": "biobb_analysis_gmx_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "GmxRgyr",
+      "tool_id": "biobb_analysis_gmx_rgyr_ext",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "GmxImage",
+      "tool_id": "biobb_analysis_gmx_image_ext",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "GmxTrjconvStr",
+      "tool_id": "biobb_analysis_gmx_trjconv_str_ext",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 6,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 7,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 15,
+      "to": 19
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 7,
+      "to": 20
+    },
+    {
+      "from": 17,
+      "to": 20
+    },
+    {
+      "from": 15,
+      "to": 21
+    },
+    {
+      "from": 17,
+      "to": 21
+    },
+    {
+      "from": 17,
+      "to": 22
+    },
+    {
+      "from": 15,
+      "to": 22
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1543__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Sample 1",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Sample 2",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Sample 3",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Sample 4",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Sample 5",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Sample 6",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Sample 7",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "Combined_Object",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Generating sex metadata",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_column/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Generating genotype metadata",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_column/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Sex_Metadata",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Genotype_metadata",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Cell_Metadata",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Manipulate AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Batched_Object",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.9+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Inspect AnnData",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_inspect/anndata_inspect/0.10.9+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 7,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_661__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "champbloc_ivr.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "champbloc_qecb.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "ficheterrain.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "IVR",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/cb_ivr/cb_ivr/0.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "QECB-Dissimilarity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/cb_dissim/cb_dissim/0.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Diversity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/cb_div/cb_div/0.0.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

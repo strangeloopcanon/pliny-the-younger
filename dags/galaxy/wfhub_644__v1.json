@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_644__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "STEC pipeline 1.0",
+      "tool_id": "pipeline_stec_1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": []
+}

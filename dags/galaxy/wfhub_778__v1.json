@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_778__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pdb",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "CanonicalFasta",
+      "tool_id": "biobb_io_canonical_fasta_ext",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "StructureCheck",
+      "tool_id": "biobb_structure_utils_structure_check_ext",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "ExtractModel",
+      "tool_id": "biobb_structure_utils_extract_model_ext",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "ExtractChain",
+      "tool_id": "biobb_structure_utils_extract_chain_ext",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "FixAltlocs",
+      "tool_id": "biobb_model_fix_altlocs_ext",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "FixSsbonds",
+      "tool_id": "biobb_model_fix_ssbonds_ext",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "RemoveMolecules",
+      "tool_id": "biobb_structure_utils_remove_molecules_ext",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "RemoveMolecules",
+      "tool_id": "biobb_structure_utils_remove_molecules_ext",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "ReduceRemoveHydrogens",
+      "tool_id": "biobb_chemistry_reduce_remove_hydrogens_ext",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "RemovePdbWater",
+      "tool_id": "biobb_structure_utils_remove_pdb_water_ext",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "FixAmides",
+      "tool_id": "biobb_model_fix_amides_ext",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "FixChirality",
+      "tool_id": "biobb_model_fix_chirality_ext",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "FixSideChain",
+      "tool_id": "biobb_model_fix_side_chain_ext",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "FixBackbone",
+      "tool_id": "biobb_model_fix_backbone_ext",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "LeapGenTop",
+      "tool_id": "biobb_amber_leap_gen_top_ext",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "SanderMdrun",
+      "tool_id": "biobb_amber_sander_mdrun_ext",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "AmberToPdb",
+      "tool_id": "biobb_amber_amber_to_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "StructureCheck",
+      "tool_id": "biobb_structure_utils_structure_check_ext",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 1,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    }
+  ]
+}

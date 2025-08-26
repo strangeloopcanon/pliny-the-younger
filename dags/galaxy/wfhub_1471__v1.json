@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1471__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "GPF DIA RAW Files (Dataset collection)",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "EXPERIMENTAL DIA RAW FILES (WIDE)",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "SPECTRAL OR PROSIT LIBRARY",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "BACKGROUND PROTEIN FASTA FILE",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "Converting RAW to mzml ",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/msconvert/3.0.20287.2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "msconvert",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/msconvert/3.0.20287.2",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Library searching",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/encyclopedia_searchtolib/encyclopedia_searchtolib/1.2.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "EncyclopeDIA Quantify",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/galaxyp/encyclopedia_quantify/encyclopedia_quantify/1.2.2+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    }
+  ]
+}

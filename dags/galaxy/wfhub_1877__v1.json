@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1877__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Assembly Plan",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "JSON params",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Missing gb fragmets from DB ",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "Workflow-1 Parameters Maystro",
+      "tool_id": "testtoolshed.g2.bx.psu.edu/repos/tduigou/parameters_maystro_workflow_1/parameters_maystro_workflow_1/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Get sequences Data From DB",
+      "tool_id": "testtoolshed.g2.bx.psu.edu/repos/tduigou/seq_from_db/seq_form_db/0.3.0+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Evaluate Manufacturability",
+      "tool_id": "testtoolshed.g2.bx.psu.edu/repos/tduigou/evaluate_manufacturability/evaluate_manufacturability/0.5.0+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Cloning Simulation",
+      "tool_id": "testtoolshed.g2.bx.psu.edu/repos/tduigou/cloning_simulation/cloning_simulation/0.2.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Save Sequence Data In DB",
+      "tool_id": "testtoolshed.g2.bx.psu.edu/repos/tduigou/seq_to_db/seq_to_db/0.3.0+galaxy2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 7
+    }
+  ]
+}

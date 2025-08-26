@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_412__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "WT Fastq Files",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "KO Fastq Files",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "GTF File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Align WT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Align KO",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bowtie2/bowtie2/2.3.4.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Counts WT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/lparsons/htseq_count/htseq_count/0.9.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Counts KO",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/lparsons/htseq_count/htseq_count/0.9.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "DE Analysis WTvsKO",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/deseq2/deseq2/2.11.40.6",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "CreateFilterOnCountsNA",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "CreateFilterOnCountsC7",
+      "tool_id": "Filter1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "CreateSortOnCounts",
+      "tool_id": "sort1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1675__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "mRNA-Seq Reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "UCSC Genome",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Cutadapt",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/lparsons/cutadapt/cutadapt/4.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "HISAT2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/hisat2/hisat2/2.2.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "featureCounts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/featurecounts/featurecounts/2.0.3+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Read Distribution",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_read_distribution/5.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Gene Body Coverage (BAM)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nilesh/rseqc/rseqc_geneBody_coverage/5.0.1+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Multi QC raw reads",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.11+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 3,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 9
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_439__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Reference FASTA",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Primer Scheme",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "PE Reads Pool1",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "PE Reads Pool2",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 4,
+      "label": "Minimum quality score to call base",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "Allele frequency to call SNV",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "Allele frequency to call indel",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 7,
+      "label": "Compute sequence length",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_compute_length/fasta_compute_length/1.0.4",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Select pool1 primers",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Select pool2 primers",
+      "tool_id": "Grep1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "fastp: Trimmed Illumina Reads Pool1",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Datamash",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.8+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.5.2",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Sort collection",
+      "tool_id": "__SORTLIST__",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Get end position of sequence",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Get end position of Pool1",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Get start position of Pool2",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "fastp: Trimmed Illumina Reads Pool2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fastp/fastp/0.24.0+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Mask Reference for Pool1",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: maskseq51/5.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Mask Reference for Pool2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/emboss_5/EMBOSS: maskseq51/5.0.0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.18",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Map with BWA-MEM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bwa/bwa_mem/0.7.18",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Samtools view",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Samtools stats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.5",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Samtools view",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_view/samtools_view/1.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Samtools stats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/samtools_stats/samtools_stats/2.0.5",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Zip collections",
+      "tool_id": "__ZIP_COLLECTION__",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Apply rules",
+      "tool_id": "__APPLY_RULES__",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Samtools merge",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/samtools_merge/samtools_merge/1.20+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "QualiMap BamQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/qualimap_bamqc/qualimap_bamqc/2.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "ivar trim",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ivar_trim/ivar_trim/1.4.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Filter failed datasets",
+      "tool_id": "__FILTER_FAILED_DATASETS__",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "ivar consensus",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/ivar_consensus/ivar_consensus/1.4.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Flatten collection",
+      "tool_id": "__FLATTEN__",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.5+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.27+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Concatenate datasets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_cat/9.5+galaxy0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "to": 10
+    },
+    {
+      "from": 2,
+      "to": 11
+    },
+    {
+      "from": 7,
+      "to": 12
+    },
+    {
+      "from": 8,
+      "to": 13
+    },
+    {
+      "from": 9,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 3,
+      "to": 16
+    },
+    {
+      "from": 10,
+      "to": 16
+    },
+    {
+      "from": 12,
+      "to": 17
+    },
+    {
+      "from": 13,
+      "to": 18
+    },
+    {
+      "from": 14,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 20
+    },
+    {
+      "from": 16,
+      "to": 21
+    },
+    {
+      "from": 18,
+      "to": 22
+    },
+    {
+      "from": 17,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 20,
+      "to": 24
+    },
+    {
+      "from": 20,
+      "to": 25
+    },
+    {
+      "from": 0,
+      "to": 26
+    },
+    {
+      "from": 22,
+      "to": 26
+    },
+    {
+      "from": 0,
+      "to": 27
+    },
+    {
+      "from": 23,
+      "to": 27
+    },
+    {
+      "from": 11,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 28
+    },
+    {
+      "from": 24,
+      "to": 28
+    },
+    {
+      "from": 21,
+      "to": 29
+    },
+    {
+      "from": 27,
+      "to": 29
+    },
+    {
+      "from": 25,
+      "to": 29
+    },
+    {
+      "from": 28,
+      "to": 30
+    },
+    {
+      "from": 28,
+      "to": 31
+    },
+    {
+      "from": 29,
+      "to": 32
+    },
+    {
+      "from": 29,
+      "to": 33
+    },
+    {
+      "from": 11,
+      "to": 34
+    },
+    {
+      "from": 31,
+      "to": 34
+    },
+    {
+      "from": 30,
+      "to": 35
+    },
+    {
+      "from": 32,
+      "to": 35
+    },
+    {
+      "from": 21,
+      "to": 36
+    },
+    {
+      "from": 33,
+      "to": 36
+    },
+    {
+      "from": 35,
+      "to": 37
+    },
+    {
+      "from": 37,
+      "to": 38
+    },
+    {
+      "from": 38,
+      "to": 39
+    },
+    {
+      "from": 38,
+      "to": 40
+    },
+    {
+      "from": 1,
+      "to": 40
+    },
+    {
+      "from": 39,
+      "to": 41
+    },
+    {
+      "from": 40,
+      "to": 42
+    },
+    {
+      "from": 5,
+      "to": 42
+    },
+    {
+      "from": 6,
+      "to": 42
+    },
+    {
+      "from": 4,
+      "to": 42
+    },
+    {
+      "from": 41,
+      "to": 43
+    },
+    {
+      "from": 42,
+      "to": 44
+    },
+    {
+      "from": 43,
+      "to": 45
+    },
+    {
+      "from": 44,
+      "to": 46
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_359__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input alignment collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "IQ-TREE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/iqtree/iqtree/1.5.5.3",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "ClipKIT. Alignment trimming software for phylogenetics.",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/padge/clipkit/clipkit/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "ASTRAL-III. Tool for estimating an unrooted species tree given a set of unrooted gene trees.",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/padge/astral/astral/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "PhyKit - Alignment-based functions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/padge/phykit/phykit_alignment_based/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "IQ-TREE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/iqtree/iqtree/1.5.5.3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    }
+  ]
+}

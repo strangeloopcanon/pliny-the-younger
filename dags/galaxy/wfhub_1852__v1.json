@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1852__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "train clinincal data",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "test clinincal data",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "train omics 1",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "test omics 1",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "train omics 2",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "test omics 2",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Flexynesis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis/flexynesis/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Extract test embeddings",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Louvain clustering",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_utils/flexynesis_utils/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Dimred true value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_plot/flexynesis_plot/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Get optimal clusters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_utils/flexynesis_utils/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Label concordance true vs louvain",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_plot/flexynesis_plot/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "compute ami_ari true vs lovain",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_utils/flexynesis_utils/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "compute ami_ari true vs optimal_cluster",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_utils/flexynesis_utils/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Dimred louvain",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_plot/flexynesis_plot/0.2.20+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 8,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 13
+    },
+    {
+      "from": 7,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 14
+    }
+  ]
+}

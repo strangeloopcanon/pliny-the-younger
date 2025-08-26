@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1114__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Sequencing reads (in any of these formats: fastq, fastq.gz, fastqsanger, fastqsanger.gz)",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "How many new files to split into during read filtering stage?",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "Minimum average read quality score to filter on",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "Minimum read length to filter on",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Trim this many nucleotides from start of read",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "Raw reads FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Split into separate files",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.5.2",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Porechop on each file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/porechop/porechop/0.2.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "NanoFilt",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/leomrtns/nanofilt/nanofilt/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Trimmed, filtered reads FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.74+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Flye",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flye/flye/2.9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Primary assembly Fasta Statistics",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fasta_stats/fasta-stats/1.0.3",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Primary assembly Bandage info",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_info/0.8.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Primary assembly Bandage image",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/bandage/bandage_image/0.8.1+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 8
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 2,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 11,
+      "to": 14
+    }
+  ]
+}

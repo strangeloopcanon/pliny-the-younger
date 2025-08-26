@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1418__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Shared file from Make.shared",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Sub.sample shared",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 2,
+      "label": "Dist.shared",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_dist_shared/mothur_dist_shared/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/4.2",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Heatmap.sim",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_heatmap_sim/mothur_heatmap_sim/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Tree.shared",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_tree_shared/mothur_tree_shared/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Venn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/mothur_venn/mothur_venn/1.39.5.0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Newick Display",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/newick_utils/newick_display/1.6+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 7
+    }
+  ]
+}

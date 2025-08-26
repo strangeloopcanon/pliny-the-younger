@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1559__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input FASTA Sequence File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "MAFFT",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/rnateam/mafft/rbc_mafft/7.508+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "FASTTREE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/fasttree/fasttree/2.1.10+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "IQ-TREE",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/iqtree/iqtree/2.1.2+galaxy2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    }
+  ]
+}

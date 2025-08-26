@@ -1,0 +1,532 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_880__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "transdecoder-peptides.fasta",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "transdecoder-nucleotides.fasta",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "STEP 1 Get IDs for complete, pos transcripts: Grep for lines starting with >",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "grep for lines with complete",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Remove > from start of lines",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Keep lines that end in (+)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "STEP 2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "STEP 3. seqtk subseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqtk/seqtk_subseq/1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "FASTA-to-Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_to_tabular/fasta2tab/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "STEP 4. cut col 1, delimit by pipe",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "seqtk_subseq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqtk/seqtk_subseq/1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Tabular-to-FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/tabular_to_fasta/tab2fasta/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "FASTA-to-Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_to_tabular/fasta2tab/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Sort",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sort_header_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "STEP 6 Grep headers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "STEP 9B. grep for >",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "STEP 9A. grep for >",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Tabular-to-FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/tabular_to_fasta/tab2fasta/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Sed to remove parentheses",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "STEP 5 get seq lengths",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_compute_length/fasta_compute_length/1.0.3",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "STEP 10A. seqtk seq",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/seqtk/seqtk_seq/1.4+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "awk to extract last field in line",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Text transformation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_sed_tool/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "FASTA-to-Tabular",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fasta_to_tabular/fasta2tab/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "STEP 7. create chroms file with na lines",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "STEP 8. create comments.txt",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_line/9.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "paste starts and stops",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "STEP 9C. paste transcripts and chroms",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "paste comments and transcript-lengths",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "STEP 10B. paste starts stops and chroms",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Paste",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Paste",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Paste",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Paste",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Tabular-to-FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/tabular_to_fasta/tab2fasta/1.1.1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 0,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 1,
+      "to": 16
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 20,
+      "to": 24
+    },
+    {
+      "from": 21,
+      "to": 25
+    },
+    {
+      "from": 22,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 27
+    },
+    {
+      "from": 24,
+      "to": 28
+    },
+    {
+      "from": 24,
+      "to": 29
+    },
+    {
+      "from": 25,
+      "to": 30
+    },
+    {
+      "from": 26,
+      "to": 31
+    },
+    {
+      "from": 27,
+      "to": 32
+    },
+    {
+      "from": 28,
+      "to": 33
+    },
+    {
+      "from": 29,
+      "to": 34
+    },
+    {
+      "from": 30,
+      "to": 35
+    },
+    {
+      "from": 30,
+      "to": 36
+    },
+    {
+      "from": 35,
+      "to": 37
+    },
+    {
+      "from": 35,
+      "to": 38
+    },
+    {
+      "from": 35,
+      "to": 39
+    },
+    {
+      "from": 36,
+      "to": 39
+    },
+    {
+      "from": 32,
+      "to": 40
+    },
+    {
+      "from": 37,
+      "to": 40
+    },
+    {
+      "from": 38,
+      "to": 41
+    },
+    {
+      "from": 33,
+      "to": 41
+    },
+    {
+      "from": 39,
+      "to": 42
+    },
+    {
+      "from": 37,
+      "to": 42
+    },
+    {
+      "from": 40,
+      "to": 43
+    },
+    {
+      "from": 39,
+      "to": 43
+    },
+    {
+      "from": 43,
+      "to": 44
+    },
+    {
+      "from": 41,
+      "to": 44
+    },
+    {
+      "from": 31,
+      "to": 45
+    },
+    {
+      "from": 44,
+      "to": 45
+    },
+    {
+      "from": 45,
+      "to": 46
+    },
+    {
+      "from": 34,
+      "to": 46
+    },
+    {
+      "from": 46,
+      "to": 47
+    },
+    {
+      "from": 47,
+      "to": 48
+    }
+  ]
+}

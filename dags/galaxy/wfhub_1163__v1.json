@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1163__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Pri Contigs GFA",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Alt Contigs GFA",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "(Trimmed) Long Reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "What type of Long Reads?",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "max depth",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "Transition parameter",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Estimated genome size",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "lineage",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "Meryl database",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 9,
+      "label": "GFA to FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/gfa_to_fa/gfa_to_fa/0.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "GFA to FASTA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/gfa_to_fa/gfa_to_fa/0.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.28+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.28+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.11+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Concatenate datasets",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/5.8.0+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.11+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.28+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.28+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Purge overlaps",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/purge_dups/purge_dups/1.2.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Merqury",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/merqury/merqury/1.3+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.11+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "gfastats",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/gfastats/gfastats/1.3.11+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Busco",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/busco/busco/5.8.0+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 9
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 4,
+      "to": 11
+    },
+    {
+      "from": 5,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 13
+    },
+    {
+      "from": 9,
+      "to": 14
+    },
+    {
+      "from": 3,
+      "to": 15
+    },
+    {
+      "from": 2,
+      "to": 15
+    },
+    {
+      "from": 9,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 12,
+      "to": 17
+    },
+    {
+      "from": 11,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 9,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 10,
+      "to": 21
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 7,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 23
+    },
+    {
+      "from": 13,
+      "to": 23
+    },
+    {
+      "from": 21,
+      "to": 24
+    },
+    {
+      "from": 3,
+      "to": 25
+    },
+    {
+      "from": 2,
+      "to": 25
+    },
+    {
+      "from": 21,
+      "to": 25
+    },
+    {
+      "from": 24,
+      "to": 26
+    },
+    {
+      "from": 25,
+      "to": 27
+    },
+    {
+      "from": 12,
+      "to": 27
+    },
+    {
+      "from": 11,
+      "to": 27
+    },
+    {
+      "from": 27,
+      "to": 28
+    },
+    {
+      "from": 26,
+      "to": 28
+    },
+    {
+      "from": 28,
+      "to": 29
+    },
+    {
+      "from": 21,
+      "to": 29
+    },
+    {
+      "from": 19,
+      "to": 30
+    },
+    {
+      "from": 29,
+      "to": 30
+    },
+    {
+      "from": 8,
+      "to": 30
+    },
+    {
+      "from": 29,
+      "to": 31
+    },
+    {
+      "from": 13,
+      "to": 31
+    },
+    {
+      "from": 29,
+      "to": 32
+    },
+    {
+      "from": 29,
+      "to": 33
+    },
+    {
+      "from": 7,
+      "to": 33
+    }
+  ]
+}

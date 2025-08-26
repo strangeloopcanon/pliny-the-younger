@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_22__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "rpSBML TAR",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "GEM SBML",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Top Ranking Pathways",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 3,
+      "label": "FBA",
+      "tool_id": "rpFBA",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Thermodynamics",
+      "tool_id": "rpThermo",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Rank Pathways",
+      "tool_id": "rpGlobalScore",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 5
+    }
+  ]
+}

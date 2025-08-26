@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_557__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Fetch structure",
+      "tool_id": "biobb_io_pdb_ext",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "ExtractAtoms",
+      "tool_id": "biobb_structure_utils_extract_atoms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "NmaRun",
+      "tool_id": "biobb_flexserv_nma_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "DmdRun",
+      "tool_id": "biobb_flexserv_dmd_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "BdRun",
+      "tool_id": "biobb_flexserv_bd_run_ext",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "CpptrajRms NMA",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "PczZip NMA",
+      "tool_id": "biobb_flexserv_pcz_zip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "CpptrajRms DMD",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "PczZip DMD",
+      "tool_id": "biobb_flexserv_pcz_zip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "CpptrajRms BD",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "PczZip BD",
+      "tool_id": "biobb_flexserv_pcz_zip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "PczUnzip NMA",
+      "tool_id": "biobb_flexserv_pcz_unzip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "PczBfactor NMA",
+      "tool_id": "biobb_flexserv_pcz_bfactor_ext",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "PczAnimate NMA",
+      "tool_id": "biobb_flexserv_pcz_animate_ext",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "PczInfo NMA",
+      "tool_id": "biobb_flexserv_pcz_info_ext",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "PczEvecs NMA",
+      "tool_id": "biobb_flexserv_pcz_evecs_ext",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "PczStiffness NMA",
+      "tool_id": "biobb_flexserv_pcz_stiffness_ext",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "PczCollectivity NMA",
+      "tool_id": "biobb_flexserv_pcz_collectivity_ext",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "PczUnzip DMD",
+      "tool_id": "biobb_flexserv_pcz_unzip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "PczUnzip BD",
+      "tool_id": "biobb_flexserv_pcz_unzip_ext",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "PczHinges DynDon",
+      "tool_id": "biobb_flexserv_pcz_hinges_ext",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "PczHinges Bfactor",
+      "tool_id": "biobb_flexserv_pcz_hinges_ext",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "PczHinges FCTE",
+      "tool_id": "biobb_flexserv_pcz_hinges_ext",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "CpptrajRms NMA 2",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "CpptrajConvert NMA",
+      "tool_id": "biobb_analysis_cpptraj_convert_ext",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "CpptrajRms DMD 2",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "CpptrajRms BD 2",
+      "tool_id": "biobb_analysis_cpptraj_rms_ext",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "to": 10
+    },
+    {
+      "from": 6,
+      "to": 11
+    },
+    {
+      "from": 6,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 13
+    },
+    {
+      "from": 6,
+      "to": 14
+    },
+    {
+      "from": 6,
+      "to": 15
+    },
+    {
+      "from": 6,
+      "to": 16
+    },
+    {
+      "from": 6,
+      "to": 17
+    },
+    {
+      "from": 8,
+      "to": 18
+    },
+    {
+      "from": 10,
+      "to": 19
+    },
+    {
+      "from": 10,
+      "to": 20
+    },
+    {
+      "from": 10,
+      "to": 21
+    },
+    {
+      "from": 10,
+      "to": 22
+    },
+    {
+      "from": 1,
+      "to": 23
+    },
+    {
+      "from": 11,
+      "to": 23
+    },
+    {
+      "from": 1,
+      "to": 24
+    },
+    {
+      "from": 13,
+      "to": 24
+    },
+    {
+      "from": 1,
+      "to": 25
+    },
+    {
+      "from": 18,
+      "to": 25
+    },
+    {
+      "from": 1,
+      "to": 26
+    },
+    {
+      "from": 19,
+      "to": 26
+    }
+  ]
+}

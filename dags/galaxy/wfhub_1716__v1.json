@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1716__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 20,
+      "label": "Trinotate",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinotate/trinotate/3.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Differential expression analysis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_run_de_analysis/trinity_run_de_analysis/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Extract and cluster differentially expressed transcripts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_analyze_diff_expr/trinity_analyze_diff_expr/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Partition genes into expression clusters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_define_clusters_by_cutting_tree/trinity_define_clusters_by_cutting_tree/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Collection of R2 reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 0,
+      "label": "Collection of R1 reads",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 3,
+      "label": "Samples description",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "Describe samples",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/describe_samples/describe_samples/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.69",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.69",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Trimmomatic",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/pjbriggs/trimmomatic/trimmomatic/0.32.3",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.69",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "FastQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/fastqc/fastqc/0.69",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "MultiQC",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/multiqc/multiqc/1.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Trinity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity/trinity/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Build expression matrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_abundance_estimates_to_matrix/trinity_abundance_estimates_to_matrix/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Align reads and estimate abundance",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_align_and_estimate_abundance/trinity_align_and_estimate_abundance/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Filter low expression transcripts",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_filter_low_expr_transcripts/trinity_filter_low_expr_transcripts/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "RNASeq samples quality check",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_samples_qccheck/trinity_samples_qccheck/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Align reads and estimate abundance",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_align_and_estimate_abundance/trinity_align_and_estimate_abundance/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Compute contig Ex90N50 statistic and Ex90 transcript count",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_contig_exn50_statistic/trinity_contig_exn50_statistic/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Build expression matrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/trinity_abundance_estimates_to_matrix/trinity_abundance_estimates_to_matrix/2.8.4",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "TransDecoder",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/transdecoder/transdecoder/3.0.1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 19,
+      "to": 21
+    },
+    {
+      "from": 3,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 19,
+      "to": 22
+    },
+    {
+      "from": 3,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 1,
+      "to": 5
+    },
+    {
+      "from": 0,
+      "to": 4
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 9
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 9,
+      "to": 11
+    },
+    {
+      "from": 8,
+      "to": 11
+    },
+    {
+      "from": 6,
+      "to": 10
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 6,
+      "to": 12
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 15
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 3,
+      "to": 14
+    },
+    {
+      "from": 15,
+      "to": 17
+    },
+    {
+      "from": 6,
+      "to": 17
+    },
+    {
+      "from": 10,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 18
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_41__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Starting modules",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_common/cp_common/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "Download images",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/idr_download_by_ids/idr_download_by_ids/0.41",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "Segment complete nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_identify_primary_objects/cp_identify_primary_objects/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Segmentation mask complete nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_convert_objects_to_image/cp_convert_objects_to_image/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Label nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_display_data_on_image/cp_display_data_on_image/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Save labelled nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_save_images/cp_save_images/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Detect dark holes in nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_enhance_or_suppress_features/cp_enhance_or_suppress_features/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Segment nucleoli that fall inside nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_mask_image/cp_mask_image/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Segment nucleoli",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_identify_primary_objects/cp_identify_primary_objects/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Convert the segmented nucleoli into an image",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_convert_objects_to_image/cp_convert_objects_to_image/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Combine masks (nuclei + nucleoli)",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_gray_to_color/cp_gray_to_color/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Save combined segmentation masks",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_save_images/cp_save_images/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Segment all nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_identify_primary_objects/cp_identify_primary_objects/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Segmentation mask nucleoli including cells touching borders",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_convert_objects_to_image/cp_convert_objects_to_image/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Extract background",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_image_math/cp_image_math/0.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Measure the image granularity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_granularity/cp_measure_granularity/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Measure the nuclei texture",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_texture/cp_measure_texture/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Measure the nuclei intensity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_object_intensity/cp_measure_object_intensity/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Measure size and shape of nuclei and nucleoli",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_object_size_shape/cp_measure_object_size_shape/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Relate nucleoli with their parent nuclei",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_relate_objects/cp_relate_objects/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Measure the image quality",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_image_quality/cp_measure_image_quality/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Measure the area occupied by nuclei and nucleoli",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_image_area_occupied/cp_measure_image_area_occupied/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Measure the image intensity",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_measure_image_intensity/cp_measure_image_intensity/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Export measurements",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_export_to_spreadsheet/cp_export_to_spreadsheet/3.1.9",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Run CellProfiler",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/cp_cellprofiler/cp_cellprofiler/3.1.9",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 1,
+      "to": 24
+    },
+    {
+      "from": 23,
+      "to": 24
+    }
+  ]
+}

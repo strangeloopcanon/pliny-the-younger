@@ -1,0 +1,616 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_251__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "metadata for January 2019 to 30th June 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 1,
+      "label": "metadata for 1st July 2019 to 31st December 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "metadata for January 2020 to 30th June 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "metadata for 1st July 2020 to 31st December 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "metadata for January 2021 to 30th June 2021",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_metadata_info/xarray_metadata_info/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "Selection  for January 2019 to 30th June 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Selection  for 1st July 2019 to 31st December 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Selection for January 2020 to 30th June 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Selection  for 1st July 2020 to 31st December 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Selection for January 2021 to 30th June 2021",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/ecology/xarray_select/xarray_select/0.18.2+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Remove beginning",
+      "tool_id": "Remove beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "Text reformatting",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Mean for January 2019 to 30th June 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Minimum for January 2019 to 30th June 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Maximum for January 2019 to 30th June 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Maximum  for 1st July 2019 to 31 December 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Minimum  for 1st July 2019 to 31 December 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Mean for 1st July 2019 to 31 December 2019",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Maximum  for January 2020 to 30th June 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Minimum  for January 2020 to 30th June 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Mean  for January 2020 to 30th June 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Maximum for 1st July 2020 to 31st December 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Minimum for 1st July 2020 to 31st December 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "Mean for 1st July 2020 to 31st December 2020",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "Maximum  for January 2021 to 30th June 2021",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "Minimum  for January 2021 to 30th June 2021",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "Mean  for January 2021 to 30th June 2021",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "Maximum 2019",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "Minimum 2019",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Mean 2019",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "Maximum 2020",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "Minimum 2020",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Mean 2020",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "Maximum consecutive years 2019, 2020, 2021",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "Minimum  consecutive years 2019, 2020, 2021",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Mean  consecutive years 2019, 2020, 2021",
+      "tool_id": "cat1",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Maximum 2019-2020",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Minimum 2019-2020",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 46,
+      "label": "Mean 2019 2020",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 47,
+      "label": "Maximum 2019-2020-2021",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 48,
+      "label": "Minimum 2019-2020-2021",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 49,
+      "label": "Mean 2019-2020-2021",
+      "tool_id": "Paste1",
+      "type": "tool"
+    },
+    {
+      "id": 50,
+      "label": "Maximum 2019-2020-2021 over lockdown",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 51,
+      "label": "Minimum 2019-2020-2021 over lockdown",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    },
+    {
+      "id": 52,
+      "label": "Mean 2019-2020-2021 over lockdown",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_awk_tool/1.1.2",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 3,
+      "to": 8
+    },
+    {
+      "from": 4,
+      "to": 9
+    },
+    {
+      "from": 5,
+      "to": 10
+    },
+    {
+      "from": 6,
+      "to": 11
+    },
+    {
+      "from": 7,
+      "to": 12
+    },
+    {
+      "from": 8,
+      "to": 13
+    },
+    {
+      "from": 9,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 15
+    },
+    {
+      "from": 11,
+      "to": 16
+    },
+    {
+      "from": 12,
+      "to": 17
+    },
+    {
+      "from": 13,
+      "to": 18
+    },
+    {
+      "from": 14,
+      "to": 19
+    },
+    {
+      "from": 15,
+      "to": 20
+    },
+    {
+      "from": 15,
+      "to": 21
+    },
+    {
+      "from": 15,
+      "to": 22
+    },
+    {
+      "from": 16,
+      "to": 23
+    },
+    {
+      "from": 16,
+      "to": 24
+    },
+    {
+      "from": 16,
+      "to": 25
+    },
+    {
+      "from": 17,
+      "to": 26
+    },
+    {
+      "from": 17,
+      "to": 27
+    },
+    {
+      "from": 17,
+      "to": 28
+    },
+    {
+      "from": 18,
+      "to": 29
+    },
+    {
+      "from": 18,
+      "to": 30
+    },
+    {
+      "from": 18,
+      "to": 31
+    },
+    {
+      "from": 19,
+      "to": 32
+    },
+    {
+      "from": 19,
+      "to": 33
+    },
+    {
+      "from": 19,
+      "to": 34
+    },
+    {
+      "from": 22,
+      "to": 35
+    },
+    {
+      "from": 23,
+      "to": 35
+    },
+    {
+      "from": 21,
+      "to": 36
+    },
+    {
+      "from": 24,
+      "to": 36
+    },
+    {
+      "from": 20,
+      "to": 37
+    },
+    {
+      "from": 25,
+      "to": 37
+    },
+    {
+      "from": 26,
+      "to": 38
+    },
+    {
+      "from": 29,
+      "to": 38
+    },
+    {
+      "from": 27,
+      "to": 39
+    },
+    {
+      "from": 30,
+      "to": 39
+    },
+    {
+      "from": 28,
+      "to": 40
+    },
+    {
+      "from": 31,
+      "to": 40
+    },
+    {
+      "from": 22,
+      "to": 41
+    },
+    {
+      "from": 23,
+      "to": 41
+    },
+    {
+      "from": 26,
+      "to": 41
+    },
+    {
+      "from": 29,
+      "to": 41
+    },
+    {
+      "from": 32,
+      "to": 41
+    },
+    {
+      "from": 21,
+      "to": 42
+    },
+    {
+      "from": 24,
+      "to": 42
+    },
+    {
+      "from": 27,
+      "to": 42
+    },
+    {
+      "from": 30,
+      "to": 42
+    },
+    {
+      "from": 33,
+      "to": 42
+    },
+    {
+      "from": 20,
+      "to": 43
+    },
+    {
+      "from": 25,
+      "to": 43
+    },
+    {
+      "from": 28,
+      "to": 43
+    },
+    {
+      "from": 31,
+      "to": 43
+    },
+    {
+      "from": 34,
+      "to": 43
+    },
+    {
+      "from": 35,
+      "to": 44
+    },
+    {
+      "from": 38,
+      "to": 44
+    },
+    {
+      "from": 36,
+      "to": 45
+    },
+    {
+      "from": 39,
+      "to": 45
+    },
+    {
+      "from": 37,
+      "to": 46
+    },
+    {
+      "from": 40,
+      "to": 46
+    },
+    {
+      "from": 44,
+      "to": 47
+    },
+    {
+      "from": 32,
+      "to": 47
+    },
+    {
+      "from": 45,
+      "to": 48
+    },
+    {
+      "from": 33,
+      "to": 48
+    },
+    {
+      "from": 46,
+      "to": 49
+    },
+    {
+      "from": 34,
+      "to": 49
+    },
+    {
+      "from": 47,
+      "to": 50
+    },
+    {
+      "from": 48,
+      "to": 51
+    },
+    {
+      "from": 49,
+      "to": 52
+    }
+  ]
+}

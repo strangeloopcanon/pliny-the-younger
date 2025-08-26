@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_51__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "PkorrP19E3_ONT_fast5.tar.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "ftp://biftp.informatik.uni-freiburg.de/pub/T0/Ahrens/SRR6982805.fastq",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "filtlong",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/filtlong/filtlong/0.2.0",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "Assembly",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flye/flye/2.3.5",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "Map with minimap2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/minimap2/minimap2/2.12",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "BAM-to-SAM",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/bam_to_sam/bam_to_sam/2.0.1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Racon",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/racon/racon/1.3.1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Nanopolish variants",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/nanopolish_variants/nanopolish_variants/0.1.0",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 7
+    },
+    {
+      "from": 2,
+      "to": 7
+    },
+    {
+      "from": 0,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    }
+  ]
+}

@@ -25,6 +25,7 @@ A lightweight, file‑backed environment for interacting with real Galaxy workfl
 - JSON‑RPC server (one JSON request per line):
   - `python scripts/mcp_server.py`
   - Methods: `new_session`, `load`, `get_prompt`, `list_runnable`, `run_step`, `state`, `list_nodes`, `describe_node`, `list_files`, `history`, `save_trace`.
+  - `run_step` responses include a numeric `reward`: `+1` for a valid step, `0` when the workflow completes, and `-1` for invalid actions.
 
 ### LLM Test (OpenAI Responses API)
 - Drive the env with `gpt-5` via the Responses API:

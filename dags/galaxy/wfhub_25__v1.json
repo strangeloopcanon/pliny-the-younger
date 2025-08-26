@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_25__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Target InChI",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "RetroRules",
+      "tool_id": "retrorules",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "GEM SBML",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Maximal Pathway Length",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Top Ranking Pathways",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "Make Source",
+      "tool_id": "makeSource",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "Sink from SBML",
+      "tool_id": "rpExtractSink",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "RetroPath2.0",
+      "tool_id": "retropath2",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "RP2paths",
+      "tool_id": "rp2paths",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Pathways to SBML",
+      "tool_id": "rpReader",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": " Complete Reactions",
+      "tool_id": "rpCofactors",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Thermodynamics",
+      "tool_id": "rpThermo",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "FBA",
+      "tool_id": "rpFBA",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Rank Pathways",
+      "tool_id": "rpGlobalScore",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Pathway Visualiser",
+      "tool_id": "rpVisualiser",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Report",
+      "tool_id": "rpReport",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 7
+    },
+    {
+      "from": 5,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 2,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 12
+    },
+    {
+      "from": 12,
+      "to": 13
+    },
+    {
+      "from": 4,
+      "to": 13
+    },
+    {
+      "from": 3,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 13,
+      "to": 15
+    }
+  ]
+}

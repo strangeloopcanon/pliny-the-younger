@@ -1,0 +1,558 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1798__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Sn Foil",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Sn foil Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "SnO2",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "SnO2 Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "Sn K edge H2 under H2",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 5,
+      "label": "Sn K edge under H2 Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "Sn K edge H2",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 7,
+      "label": "Sn K edge Ar",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 8,
+      "label": "Sn K edge Air",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 9,
+      "label": "Sn3Pt Sn Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 10,
+      "label": "Pt L3 edge H2 under H2",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 11,
+      "label": "Pt L3 edge under H2 Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 12,
+      "label": "Pt L3 edge H2",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 13,
+      "label": "Pt L3 edge Ar",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 14,
+      "label": "Pt L3 edge Air",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 15,
+      "label": "Sn3Pt Pt Calibration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 16,
+      "label": "Pt3Sn Cif",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 17,
+      "label": "SnO2 Cif",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 18,
+      "label": "PtO2 Cif",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 19,
+      "label": "Extract Sn Foil",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "Extract SnO2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "Merge Sn K edge H2 under H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "Merge Sn K edge H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "Merge Sn K edge Ar",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Merge Sn K edge Air",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Merge Pt L3 edge H2 under H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Merge Pt L3 edge H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Merge Pt L3 edge Ar",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "Merge Pt L3 edge Air",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_athena/larch_athena/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "Pt3Sn FEFF: Sn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_feff/larch_feff/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "Pt3Sn FEFF: Pt",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_feff/larch_feff/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "SnO2 FEFF",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_feff/larch_feff/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 32,
+      "label": "PtO2 FEFF",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_feff/larch_feff/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 33,
+      "label": "LCF: Sn Foil / SnO2, H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 34,
+      "label": "LCF: Pt3Sn / SnO2, H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 35,
+      "label": "LCF: Sn Foil / SnO2, Ar",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 36,
+      "label": "LCF: Pt3Sn / SnO2, Ar",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 37,
+      "label": "Sn K XANES Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_plot/larch_plot/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 38,
+      "label": "LCF: Sn Foil / SnO2, Air",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 39,
+      "label": "LCF: Pt3Sn / SnO2, Air",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_lcf/larch_lcf/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 40,
+      "label": "Pt L3 XANES Plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_plot/larch_plot/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 41,
+      "label": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_select_paths/larch_select_paths/0.9.80+galaxy0",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_select_paths/larch_select_paths/0.9.80+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 42,
+      "label": "Artemis: H2 under H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_artemis/larch_artemis/0.9.80+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 43,
+      "label": "Artemis: H2",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_artemis/larch_artemis/0.9.80+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 44,
+      "label": "Artemis: Ar",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_artemis/larch_artemis/0.9.80+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 45,
+      "label": "Artemis: Air",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/muon-spectroscopy-computational-project/larch_artemis/larch_artemis/0.9.80+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 19
+    },
+    {
+      "from": 1,
+      "to": 19
+    },
+    {
+      "from": 2,
+      "to": 20
+    },
+    {
+      "from": 3,
+      "to": 20
+    },
+    {
+      "from": 4,
+      "to": 21
+    },
+    {
+      "from": 5,
+      "to": 21
+    },
+    {
+      "from": 6,
+      "to": 22
+    },
+    {
+      "from": 9,
+      "to": 22
+    },
+    {
+      "from": 7,
+      "to": 23
+    },
+    {
+      "from": 9,
+      "to": 23
+    },
+    {
+      "from": 8,
+      "to": 24
+    },
+    {
+      "from": 9,
+      "to": 24
+    },
+    {
+      "from": 10,
+      "to": 25
+    },
+    {
+      "from": 11,
+      "to": 25
+    },
+    {
+      "from": 12,
+      "to": 26
+    },
+    {
+      "from": 15,
+      "to": 26
+    },
+    {
+      "from": 13,
+      "to": 27
+    },
+    {
+      "from": 15,
+      "to": 27
+    },
+    {
+      "from": 14,
+      "to": 28
+    },
+    {
+      "from": 15,
+      "to": 28
+    },
+    {
+      "from": 16,
+      "to": 29
+    },
+    {
+      "from": 16,
+      "to": 30
+    },
+    {
+      "from": 17,
+      "to": 31
+    },
+    {
+      "from": 18,
+      "to": 32
+    },
+    {
+      "from": 19,
+      "to": 33
+    },
+    {
+      "from": 20,
+      "to": 33
+    },
+    {
+      "from": 22,
+      "to": 33
+    },
+    {
+      "from": 21,
+      "to": 34
+    },
+    {
+      "from": 20,
+      "to": 34
+    },
+    {
+      "from": 22,
+      "to": 34
+    },
+    {
+      "from": 19,
+      "to": 35
+    },
+    {
+      "from": 20,
+      "to": 35
+    },
+    {
+      "from": 23,
+      "to": 35
+    },
+    {
+      "from": 21,
+      "to": 36
+    },
+    {
+      "from": 20,
+      "to": 36
+    },
+    {
+      "from": 23,
+      "to": 36
+    },
+    {
+      "from": 19,
+      "to": 37
+    },
+    {
+      "from": 20,
+      "to": 37
+    },
+    {
+      "from": 21,
+      "to": 37
+    },
+    {
+      "from": 22,
+      "to": 37
+    },
+    {
+      "from": 23,
+      "to": 37
+    },
+    {
+      "from": 24,
+      "to": 37
+    },
+    {
+      "from": 19,
+      "to": 38
+    },
+    {
+      "from": 20,
+      "to": 38
+    },
+    {
+      "from": 24,
+      "to": 38
+    },
+    {
+      "from": 21,
+      "to": 39
+    },
+    {
+      "from": 20,
+      "to": 39
+    },
+    {
+      "from": 24,
+      "to": 39
+    },
+    {
+      "from": 25,
+      "to": 40
+    },
+    {
+      "from": 26,
+      "to": 40
+    },
+    {
+      "from": 27,
+      "to": 40
+    },
+    {
+      "from": 28,
+      "to": 40
+    },
+    {
+      "from": 32,
+      "to": 41
+    },
+    {
+      "from": 31,
+      "to": 41
+    },
+    {
+      "from": 29,
+      "to": 41
+    },
+    {
+      "from": 30,
+      "to": 41
+    },
+    {
+      "from": 25,
+      "to": 42
+    },
+    {
+      "from": 21,
+      "to": 42
+    },
+    {
+      "from": 41,
+      "to": 42
+    },
+    {
+      "from": 26,
+      "to": 43
+    },
+    {
+      "from": 22,
+      "to": 43
+    },
+    {
+      "from": 41,
+      "to": 43
+    },
+    {
+      "from": 27,
+      "to": 44
+    },
+    {
+      "from": 23,
+      "to": 44
+    },
+    {
+      "from": 41,
+      "to": 44
+    },
+    {
+      "from": 28,
+      "to": 45
+    },
+    {
+      "from": 24,
+      "to": 45
+    },
+    {
+      "from": 41,
+      "to": 45
+    }
+  ]
+}

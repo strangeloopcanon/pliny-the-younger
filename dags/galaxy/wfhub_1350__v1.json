@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1350__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input SDF File",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Conversion to XYZ format",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/openbabel_compound_convert/openbabel_compound_convert/3.1.1+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 2,
+      "label": "QCxMS neutral run",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/qcxms_neutral_run/qcxms_neutral_run/5.2.1+galaxy6",
+      "type": "tool"
+    },
+    {
+      "id": 3,
+      "label": "QCxMS production run",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/qcxms_production_run/qcxms_production_run/5.2.1+galaxy4",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "QCxMS get results",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/recetox/qcxms_getres/qcxms_getres/5.2.1+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 1
+    },
+    {
+      "from": 1,
+      "to": 2
+    },
+    {
+      "from": 2,
+      "to": 3
+    },
+    {
+      "from": 1,
+      "to": 4
+    },
+    {
+      "from": 3,
+      "to": 4
+    }
+  ]
+}

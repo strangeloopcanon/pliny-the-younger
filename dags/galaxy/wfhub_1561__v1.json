@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1561__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Input MultiSample Collection",
+      "tool_id": null,
+      "type": "data_collection_input"
+    },
+    {
+      "id": 1,
+      "label": "chrom_sizes",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "gencode.v46.annotation.gtf.gz",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "pp.import_data",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 4,
+      "label": "metrics.tsse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 5,
+      "label": "pl.tsse",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 6,
+      "label": "pp.filter_cells",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "pp.add_tile_matrix",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "pp.select_features",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "pp.scrublet",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "pp.filter_doublets",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Extract element identifiers",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/collection_element_identifiers/collection_element_identifiers/0.0.2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "Extract first dataset",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "Select first",
+      "tool_id": "Show beginning1",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Filter collection",
+      "tool_id": "__FILTER_FROM_FILE__",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Concatenate AnnDatas",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/anndata_manipulate/anndata_manipulate/0.10.3+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "pp.select_features on all",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "tl.spectral",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "tl.umap_no-batch-correction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "pl.umap_no-batch-correction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "pp.harmony",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "pp.mnn_correct",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "pp.scanorama",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_preprocessing/snapatac2_preprocessing/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "tl.umap_batch-correction",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "tl.umap_mnn-correct",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "tl.umap_scanorama",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "UMAP-plot of X_spectral_harmony",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "pp.knn",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 28,
+      "label": "UMAP-plot of X_spectral_mnn-correct",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 29,
+      "label": "UMAP plot of X_spectral_scanorama",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 30,
+      "label": "tl.leiden",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_clustering/snapatac2_clustering/2.6.4+galaxy1",
+      "type": "tool"
+    },
+    {
+      "id": 31,
+      "label": "UMAP-plot of Leiden Clusters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/snapatac2_plotting/snapatac2_plotting/2.6.4+galaxy1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 3
+    },
+    {
+      "from": 0,
+      "to": 3
+    },
+    {
+      "from": 3,
+      "to": 4
+    },
+    {
+      "from": 2,
+      "to": 4
+    },
+    {
+      "from": 4,
+      "to": 5
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 7,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "to": 9
+    },
+    {
+      "from": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "to": 14
+    },
+    {
+      "from": 10,
+      "to": 14
+    },
+    {
+      "from": 12,
+      "to": 15
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "to": 18
+    },
+    {
+      "from": 18,
+      "to": 19
+    },
+    {
+      "from": 18,
+      "to": 20
+    },
+    {
+      "from": 18,
+      "to": 21
+    },
+    {
+      "from": 18,
+      "to": 22
+    },
+    {
+      "from": 20,
+      "to": 23
+    },
+    {
+      "from": 21,
+      "to": 24
+    },
+    {
+      "from": 22,
+      "to": 25
+    },
+    {
+      "from": 23,
+      "to": 26
+    },
+    {
+      "from": 23,
+      "to": 27
+    },
+    {
+      "from": 24,
+      "to": 28
+    },
+    {
+      "from": 25,
+      "to": 29
+    },
+    {
+      "from": 27,
+      "to": 30
+    },
+    {
+      "from": 30,
+      "to": 31
+    }
+  ]
+}

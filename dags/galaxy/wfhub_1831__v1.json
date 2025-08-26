@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1831__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Non_diseased_lung_minimal.zip",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "Xenium_hLung_v1_metadata.csv",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "test.RData",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "test.RHistory",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "workspace.RData",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "workspace.RHistory",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Non_diseased_lung_minimal.RDS",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "RStudio",
+      "tool_id": "interactive_tool_rstudio",
+      "type": "tool"
+    }
+  ],
+  "edges": []
+}

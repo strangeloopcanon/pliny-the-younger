@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_1874__v1.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "clinical_train",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 1,
+      "label": "clinical_test",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 2,
+      "label": "omics1_train",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "omics1_test",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 4,
+      "label": "omics2_train",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 5,
+      "label": "omics2_test",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 6,
+      "label": "Flexynesis",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis/flexynesis/0.2.20+galaxy3",
+      "type": "tool"
+    },
+    {
+      "id": 7,
+      "label": "Extract prediction file",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 8,
+      "label": "Extract test Embeddings",
+      "tool_id": "__EXTRACT_DATASET__",
+      "type": "tool"
+    },
+    {
+      "id": 9,
+      "label": "Calculate median of predicted value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/datamash_ops/datamash_ops/1.9+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 10,
+      "label": "add boolean column for high and low risk",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/devteam/column_maker/Add_a_column1/2.1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "rename boolean to high and low",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_replace_in_column/9.5+galaxy2",
+      "type": "tool"
+    },
+    {
+      "id": 12,
+      "label": "High-Low risk groups embedding plot",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/flexynesis_plot/flexynesis_plot/0.2.20+galaxy3",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 5,
+      "to": 6
+    },
+    {
+      "from": 4,
+      "to": 6
+    },
+    {
+      "from": 1,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "to": 6
+    },
+    {
+      "from": 0,
+      "to": 6
+    },
+    {
+      "from": 2,
+      "to": 6
+    },
+    {
+      "from": 6,
+      "to": 7
+    },
+    {
+      "from": 6,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "to": 9
+    },
+    {
+      "from": 7,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "to": 11
+    },
+    {
+      "from": 8,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 12
+    }
+  ]
+}

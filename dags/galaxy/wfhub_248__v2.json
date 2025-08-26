@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "source_path": "harvest/workflowhub/ga/wfhub_248__v2.ga",
+    "format": "galaxy.ga"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "label": "Salt concentration",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 1,
+      "label": "Number of simulations",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 2,
+      "label": "Apoprotein PDB",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 3,
+      "label": "Water model",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 4,
+      "label": "pH",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 5,
+      "label": "Force field",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 6,
+      "label": "Ligand SDF",
+      "tool_id": null,
+      "type": "data_input"
+    },
+    {
+      "id": 7,
+      "label": "NVT equilibration steps",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 8,
+      "label": "NPT equilibration steps",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 9,
+      "label": "Production steps",
+      "tool_id": null,
+      "type": "parameter_input"
+    },
+    {
+      "id": 10,
+      "label": "Compose text parameter value",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/iuc/compose_text_param/compose_text_param/0.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 11,
+      "label": "Create GRO and TOP complex files",
+      "tool_id": null,
+      "type": "subworkflow"
+    },
+    {
+      "id": 12,
+      "label": "Create text file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_text_file_with_recurring_lines/1.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 13,
+      "label": "GROMACS structure configuration",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 14,
+      "label": "Split file",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/split_file_to_collection/split_file_to_collection/0.5.1",
+      "type": "tool"
+    },
+    {
+      "id": 15,
+      "label": "Parse parameter value",
+      "tool_id": "param_value_from_file",
+      "type": "tool"
+    },
+    {
+      "id": 16,
+      "label": "GROMACS solvation and adding ions",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_solvate/gmx_solvate/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 17,
+      "label": "GROMACS energy minimization",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_em/gmx_em/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 18,
+      "label": "Convert Parameters",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/parmconv/parmconv/21.10+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 19,
+      "label": "GROMACS simulation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_sim/gmx_sim/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 20,
+      "label": "GROMACS simulation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_sim/gmx_sim/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 21,
+      "label": "GROMACS simulation",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_sim/gmx_sim/2022+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 22,
+      "label": "MDTraj file converter",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/md_converter/md_converter/1.9.6+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 23,
+      "label": "MMPBSA/MMGBSA",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/chemteam/mmpbsa_mmgbsa/mmpbsa_mmgbsa/21.10+galaxy0",
+      "type": "tool"
+    },
+    {
+      "id": 24,
+      "label": "Search in textfiles",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/bgruening/text_processing/tp_grep_tool/1.1.1",
+      "type": "tool"
+    },
+    {
+      "id": 25,
+      "label": "Collapse Collection",
+      "tool_id": "toolshed.g2.bx.psu.edu/repos/nml/collapse_collections/collapse_dataset/5.1.0",
+      "type": "tool"
+    },
+    {
+      "id": 26,
+      "label": "Cut",
+      "tool_id": "Cut1",
+      "type": "tool"
+    },
+    {
+      "id": 27,
+      "label": "Summary Statistics",
+      "tool_id": "Summary_Statistics1",
+      "type": "tool"
+    }
+  ],
+  "edges": [
+    {
+      "from": 0,
+      "to": 10
+    },
+    {
+      "from": 2,
+      "to": 11
+    },
+    {
+      "from": 5,
+      "to": 11
+    },
+    {
+      "from": 6,
+      "to": 11
+    },
+    {
+      "from": 3,
+      "to": 11
+    },
+    {
+      "from": 4,
+      "to": 11
+    },
+    {
+      "from": 10,
+      "to": 12
+    },
+    {
+      "from": 1,
+      "to": 12
+    },
+    {
+      "from": 11,
+      "to": 13
+    },
+    {
+      "from": 12,
+      "to": 14
+    },
+    {
+      "from": 14,
+      "to": 15
+    },
+    {
+      "from": 15,
+      "to": 16
+    },
+    {
+      "from": 13,
+      "to": 16
+    },
+    {
+      "from": 11,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "to": 17
+    },
+    {
+      "from": 16,
+      "to": 18
+    },
+    {
+      "from": 17,
+      "to": 19
+    },
+    {
+      "from": 11,
+      "to": 19
+    },
+    {
+      "from": 7,
+      "to": 19
+    },
+    {
+      "from": 16,
+      "to": 19
+    },
+    {
+      "from": 19,
+      "to": 20
+    },
+    {
+      "from": 11,
+      "to": 20
+    },
+    {
+      "from": 8,
+      "to": 20
+    },
+    {
+      "from": 16,
+      "to": 20
+    },
+    {
+      "from": 20,
+      "to": 21
+    },
+    {
+      "from": 9,
+      "to": 21
+    },
+    {
+      "from": 16,
+      "to": 21
+    },
+    {
+      "from": 21,
+      "to": 22
+    },
+    {
+      "from": 18,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "to": 23
+    },
+    {
+      "from": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "to": 26
+    },
+    {
+      "from": 26,
+      "to": 27
+    }
+  ]
+}
