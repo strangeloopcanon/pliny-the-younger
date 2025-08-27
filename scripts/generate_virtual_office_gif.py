@@ -241,7 +241,7 @@ def draw_frame(t: float, W: int, H: int, nodes: Dict[str, Node], edges: List[Edg
         draw_node(draw, center, n.radius, n.color, n.label, node_font)
 
     # Header / legend
-    title = "Virtual Office for Bio‑Genomics — Services Interacting in Real Time"
+    title = "Virtual Office for Bio‑Genomics"
     # Keep title anchored near the top of the content region
     draw.text((pad, 8 + offset_y), title, fill=(255,255,255,255), font=fonts["title"], stroke_width=3, stroke_fill=(0,0,0,255)) 
     legend = [
