@@ -250,15 +250,17 @@ def draw_frame(t: float, W: int, H: int, nodes: Dict[str, Node], edges: List[Edg
         (LIME, "Quality/Security"),
         (AMBER, "Results/Artifacts"),
     ]
-    # Legend box
-    lbx, lbw, lbh = W - 360, 340, 120
-    lby = 6 + offset_y
+    # Legend box (smaller, tighter to top‑right)
+    lbw, lbh = 260, 96
+    lbx = W - lbw - 16
+    lby = 8 + offset_y
     draw.rounded_rectangle([lbx, lby, lbx + lbw, lby + lbh], radius=10, fill=(12, 16, 26, 200))
-    lx, ly = lbx + 12, lby + 10
+    lx, ly = lbx + 10, lby + 8
     for color, label in legend:
-        draw.rectangle([lx, ly + 6, lx + 22, ly + 26], fill=(*color, 235))
-        draw.text((lx + 30, ly + 4), label, fill=(255,255,255,255), font=fonts["legend"], stroke_width=2, stroke_fill=(0,0,0,255))
-        ly += 26
+        # Smaller swatch and tighter spacing
+        draw.rectangle([lx, ly + 3, lx + 18, ly + 19], fill=(*color, 235))
+        draw.text((lx + 26, ly + 1), label, fill=(255,255,255,255), font=fonts["legend"], stroke_width=1, stroke_fill=(0,0,0,255))
+        ly += 22
 
     return img
 
@@ -292,7 +294,8 @@ def main():
         "title": load_font(int(28 * fs)),
         "room": load_font(int(22 * fs)),
         "node": load_font(int(18 * fs)),
-        "legend": load_font(int(16 * fs)),
+        # Slightly smaller legend font for a lighter footprint
+        "legend": load_font(int(14 * fs)),
     }
 
     nodes, edges = build_scene()
