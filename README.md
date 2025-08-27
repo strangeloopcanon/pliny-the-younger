@@ -1,5 +1,7 @@
 ## Pliny the Younger — Workflow DAG Play Environment
 
+![Virtual Office Overview](assets/virtual-office.gif)
+
 ### Getting Started (Compose + Sample)
 - Compose a branchy example and run it:
   - `python scripts/compose_dag.py --recipe variant-calling --branchy --num-branches 3 --out dags/synthetic/variant_branchy.json`
@@ -148,6 +150,11 @@ Should you commit these folders?
 - Multiple valid rollouts exist (partial‑order constraints). Use server sessions to branch and explore.
 - Outputs are named by tool keywords (e.g., `aligned.bam`, `variants.vcf`, `report.html`).
 - Secrets: `.env` is gitignored. Never commit keys.
+
+### Visualization
+- Generate a shareable animated GIF of the "Virtual Office" with animated flows:
+  - `make viz-gif`
+- See `docs/virtual-office-visualization.md` for concept and options.
 
 ### At a Glance (Flow Diagram)
 
