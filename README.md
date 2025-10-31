@@ -1,6 +1,6 @@
-## Pliny the Younger — Workflow DAG Play Environment
+![Virtual Office Visualization](assets/virtual-office.gif)
 
-![Virtual Office Overview](assets/virtual-office.gif)
+## Pliny the Younger — Workflow DAG Play Environment
 
 ### Getting Started (Compose + Sample)
 - Compose a branchy example and run it:
@@ -16,6 +16,16 @@ A lightweight, file‑backed environment for interacting with real Galaxy workfl
 
 - a simple CLI for interactive play, and
 - a minimal JSON‑RPC server (MCP‑style) suitable for wiring into agents, plus a ready‑to‑run LLM test using OpenAI’s Responses API (model `gpt-5`).
+
+### Pipeline Complexity Snapshot
+Here are the five richest Galaxy pipelines ranked by `scripts/pipeline_complexity.py` (full report in `docs/pipeline-complexity-report.md`).
+| rank | pipeline | nodes | edges | unique tools | longest path | max fan out | score |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | `wfhub_629__v1` | 91 | 110 | 31 | 25 | 7 | 362.25 |
+| 2 | `wfhub_607__v1` | 81 | 98 | 27 | 25 | 7 | 327.75 |
+| 3 | `wfhub_1260__v1` | 70 | 87 | 33 | 36 | 4 | 318.50 |
+| 4 | `wfhub_1260__v2` | 70 | 87 | 33 | 36 | 4 | 318.50 |
+| 5 | `wfhub_1688__v1` | 60 | 98 | 35 | 22 | 12 | 283.50 |
 
 ### Repo Layout
 - `env/`: environment core (`GalaxyDAGEnv`), simulators, and a tiny JSON‑RPC client.
@@ -42,8 +52,23 @@ A lightweight, file‑backed environment for interacting with real Galaxy workfl
 ### LLM Test (OpenAI Responses API)
 - Drive the env with `gpt-5` via the Responses API:
   - `python scripts/test_llm_env.py --model gpt-5`
-  - Auto‑selects a DAG (≥10 nodes) or pass `--dag <path>`.
+  - Auto-selects a DAG (≥10 nodes) or pass `--dag <path>`.
   - Saves rollout trace under `traces/` (gitignored).
+
+-### Multi-Provider Eval Runner
+- Run smoke evals against any combination of providers:
+  - `python scripts/run_model_eval.py --dag dags/galaxy/smoke-test.json --model openai:gpt-5 --model anthropic:claude-4-sonnet --model gemini:gemini-2.5-pro --model openrouter:grok-4`
+- Loads API keys from `.env` (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GOOGLE_API_KEY`).
+- Stores structured outputs under `runs/evals/<suite>/<provider>/<model>/`.
+- The Anthropic adapter maps `claude-4-sonnet` to the latest available API id (`claude-sonnet-4-20250514`).
+- The OpenRouter adapter targets hosted models such as `grok-4` using `OPENROUTER_API_KEY`.
+
+### Suite Runs + Summary
+- Define a suite in YAML: `docs/eval-suites/galaxy-large.yaml`.
+- Run it end‑to‑end and summarize:
+  - `python scripts/run_model_eval.py --suite-file docs/eval-suites/galaxy-large.yaml --suite galaxy-large`
+  - `python scripts/summarize_evals.py --suite galaxy-large`
+- Or simply: `make evals`
 
 ### Example LLM Rollout
 - Real run using `gpt-5-mini` with strict JSON schema on a ≥20‑node Galaxy DAG.
