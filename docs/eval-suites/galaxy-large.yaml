@@ -1,0 +1,19 @@
+name: galaxy-large
+defaults:
+  max_steps: "nodes+5"
+  strict_json: true
+  max_invalid: 10
+models:
+  - name: openai:gpt-5
+  - name: anthropic:claude-4-sonnet
+  - name: gemini:gemini-2.5-pro
+    overrides:
+      max_output_tokens: 1024
+      strict_json: true
+  - name: openrouter:grok-4
+    overrides:
+      max_output_tokens: 1024
+dags:
+  - path: dags/galaxy/wfhub_629__v1.json
+  - path: dags/galaxy/wfhub_607__v1.json
+  - path: dags/galaxy/wfhub_1487__v2.json

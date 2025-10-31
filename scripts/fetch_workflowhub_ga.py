@@ -26,6 +26,7 @@ import zipfile
 from typing import Any, Dict, List, Optional, Tuple
 
 import requests
+import random
 from urllib.parse import quote, urlparse, parse_qs
 
 
@@ -54,10 +55,31 @@ def save_manifest(m: Dict[str, Any]):
         json.dump(m, f, indent=2)
 
 
-def get_json(url: str) -> Any:
-    r = requests.get(url, timeout=60)
-    r.raise_for_status()
-    return r.json()
+def get_json(url: str, retries: int = 5, backoff: float = 1.6, initial_delay: float = 0.5) -> Any:
+    """GET JSON with simple retry on transient failures (429/5xx).
+    Returns parsed JSON or raises after exhausting retries.
+    """
+    delay = initial_delay
+    last_exc: Optional[Exception] = None
+    for attempt in range(retries):
+        try:
+            r = requests.get(url, timeout=60)
+            # Retry on rate limiting or server errors
+            if r.status_code == 429 or 500 <= r.status_code < 600:
+                raise requests.HTTPError(f"HTTP {r.status_code}", response=r)
+            r.raise_for_status()
+            return r.json()
+        except requests.RequestException as exc:
+            last_exc = exc
+            if attempt == retries - 1:
+                break
+            # jittered backoff
+            time.sleep(delay + random.random() * 0.25)
+            delay *= backoff
+    # Final failure: re-raise to preserve original behavior
+    if last_exc:
+        raise last_exc
+    raise RuntimeError("Unexpected get_json failure")
 
 
 def try_trs_descriptor(tool_id: str, ver_id: str) -> Optional[str]:
